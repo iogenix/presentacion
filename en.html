@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>iO.GENIX brand presentation</title>
-<meta name="claude:search" content="Interactive brand presentation for the sports nutrition brand iO.GENIX, as a scrolling web story and as a 16:9 slide deck for projecting. It covers the company and its own factory, evidence-based ingredients, the RC Deportivo, CD Eldense and HAC Sport Center partnerships, the product range and new launches, athletes, content channels, Fit Wear and the partnership offer. Also called a company deck, brand book or corporate presentation.">
+<meta name="claude:search" content="Interactive presentation of the iO.GENIX sports nutrition brand, as a scrolling web page and as 16:9 slides for projecting. Covers the company and its own factory, the ingredients, the partnerships with RC Deportivo, CD Eldense and HAC Sport Center, the catalogue and new products, the athletes, the channels, Fit Wear and the offer for partners. Also: corporate dossier or company presentation.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -138,12 +138,21 @@ header .lg{width:clamp(110px,10vw,148px)}
 .vals button[aria-pressed=true],.vals button:hover{background:var(--gold);color:#111;border-color:var(--gold)}
 #vtxt{min-height:3.4em;margin-top:16px;color:#e1e4e8;font-size:18px;font-weight:300;transition:opacity .3s}
 .qb blockquote{margin:0;font-family:var(--k);font-style:italic;font-size:clamp(34px,5vw,84px);line-height:1.06;max-width:19ch}
+.evo{display:grid;grid-template-columns:1fr auto;gap:clamp(30px,5vw,90px);align-items:center}
+.evo .phone{width:clamp(200px,18vw,290px)}
+@media(max-width:820px){.evo{grid-template-columns:1fr;justify-items:center}.evo>div{justify-self:stretch}}
 .qb cite{display:block;margin-top:28px;font:400 16px var(--r);color:var(--mute);font-style:normal}
 
 /* phones: caption sits under the frame, never over the video */
 .phone{width:clamp(190px,16vw,270px);margin:0;flex:none}
 .phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:28px;border:6px solid #000;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px var(--line);background:#000}
-.phone figcaption{margin-top:12px;font-size:13px;line-height:1.4;color:var(--mute);text-align:center}
+.phone{display:block;color:inherit;text-decoration:none}
+.phone .pv{position:relative;display:block}
+.phone .pv::after{content:"";position:absolute;left:50%;top:50%;width:66px;height:66px;margin:-33px 0 0 -33px;border-radius:50%;background:rgba(10,10,12,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23F7C531'/%3E%3C/svg%3E") 55% 50%/30px no-repeat;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(4px);transition:transform .35s var(--ease),background-color .35s}
+.phone:hover .pv::after,.phone:focus-visible .pv::after{transform:scale(1.12);background-color:rgba(10,10,12,.8)}
+.phone .fc{display:block;margin-top:12px;font-size:13px;line-height:1.4;color:var(--mute);text-align:center}
+.phone .fc b{display:block;margin-top:4px;font-weight:600;color:var(--gold)}
+.phone:hover .fc b{text-decoration:underline}
 .phones{display:flex;gap:clamp(14px,1.6vw,26px);align-items:flex-start}
 .phones .phone:nth-child(2){margin-top:8vh}
 .media2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,70px);align-items:center}
@@ -187,8 +196,11 @@ header .lg{width:clamp(110px,10vw,148px)}
 .tabs button{display:flex;align-items:center;gap:12px;background:rgba(0,0,0,.45);border:1px solid var(--line);border-radius:999px;padding:6px 20px 6px 6px;min-height:52px;font-weight:500;transition:all .3s}
 .tabs button img{width:40px;height:40px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}
 .tabs button[aria-selected=true]{background:var(--gold);color:#111;border-color:var(--gold)}
-.club{display:none;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);align-items:center}
-.club.on{display:grid;animation:cin .8s var(--ease)}
+.club{display:none;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);align-items:start}
+.club.on{display:grid}
+#football .lead{margin-bottom:clamp(30px,5vh,56px)}
+.club+.club{margin-top:clamp(48px,7vh,88px);padding-top:clamp(40px,6vh,72px);border-top:1px solid var(--line)}
+.club .crest{display:block;width:64px;height:64px;object-fit:contain;background:#fff;border-radius:50%;padding:6px;margin-bottom:18px}
 @keyframes cin{from{opacity:0;transform:translateY(24px)}}
 .club h3{font-size:clamp(30px,3.2vw,52px);margin-bottom:14px}
 .club ul{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:10px}
@@ -212,6 +224,8 @@ header .lg{width:clamp(110px,10vw,148px)}
 .pstrip figure{margin:0;aspect-ratio:4/5;border-radius:18px;overflow:hidden;cursor:zoom-in}
 .pstrip img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
 .pstrip figure:hover img{transform:scale(1.06)}
+.pstrip.one{grid-template-columns:minmax(0,1fr);max-width:1000px}
+.pstrip.one figure{aspect-ratio:16/9}
 
 /* everyday */
 .map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:6vh}
@@ -272,10 +286,19 @@ dialog::backdrop{background:rgba(8,9,10,.85);backdrop-filter:blur(8px)}
 .nc .nw{background:#111;color:var(--gold);top:18px;left:18px}
 
 /* flavours */
-.fw{display:flex;flex-wrap:wrap;gap:12px;margin-top:5vh}
-.fw button{border:0;border-radius:999px;padding:12px 22px;font-size:clamp(15px,1.2vw,18px);font-weight:500;background:var(--c,#333);color:var(--t,#111);transition:transform .35s var(--ease),box-shadow .35s;min-height:48px}
-.fw button:hover{transform:translateY(-5px) rotate(-2deg);box-shadow:0 16px 28px rgba(0,0,0,.4)}
-#ftxt{margin-top:24px;font-size:18px;color:#e1e4e8;min-height:2em;font-weight:300}
+.fw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:5vh}
+.fw button{position:relative;border:0;border-radius:20px;padding:0;aspect-ratio:1/1.12;display:flex;flex-direction:column;overflow:hidden;cursor:pointer;color:var(--t,#111);background:radial-gradient(circle at 50% 36%,color-mix(in srgb,var(--c) 70%,#fff) 0,var(--c) 52%,color-mix(in srgb,var(--c) 62%,#000) 100%);transition:transform .35s var(--ease),box-shadow .35s}
+.fw .im{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:12% 10% 2%}
+.fw img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35));transition:transform .5s var(--ease)}
+.fw b{display:block;padding:6px 8px 11px;font-size:clamp(12px,.92vw,15px);font-weight:600;line-height:1.15;text-align:center}
+.fw button:hover,.fw button.on{transform:translateY(-6px) rotate(-1.5deg);box-shadow:0 18px 30px rgba(0,0,0,.45)}
+.fw button:hover img,.fw button.on img{transform:scale(1.14) rotate(-7deg)}
+.fw button.on{outline:3px solid #fff;outline-offset:3px}
+.fwd{gap:14px;margin-top:22px}.fwd button{aspect-ratio:auto;height:150px;border-radius:18px}.fwd b{font-size:17px;padding:4px 6px 10px}
+#ftxt{margin-top:22px;font-size:18px;color:#e1e4e8;min-height:2em;font-weight:300}#ftxt b{font-weight:700;margin-right:6px}
+#fx{position:fixed;left:0;top:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483000}
+.fw button.ph .im{padding:0;margin:8px 8px 0;border-radius:14px;overflow:hidden}.fw button.ph img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;filter:none}
+.fw button.ph:hover img,.fw button.ph.on img{transform:scale(1.08)}
 
 /* team */
 .tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:5vh}
@@ -323,6 +346,7 @@ dialog::backdrop{background:rgba(8,9,10,.85);backdrop-filter:blur(8px)}
 .wr figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
 
 /* care */
+.fplogo{display:block;width:min(320px,70%);height:auto;margin-top:34px}
 .cg4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:5vh}
 .cc{background:var(--bg3);border:1px solid var(--line);border-radius:22px;padding:26px;transition:all .4s var(--ease)}
 .cc:hover{border-color:var(--gold);transform:translateY(-5px)}
@@ -334,7 +358,7 @@ dialog::backdrop{background:rgba(8,9,10,.85);backdrop-filter:blur(8px)}
 /* partner */
 .acc{margin-top:4vh;border-top:1px solid var(--line)}
 .acc details{border-bottom:1px solid var(--line)}
-.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 6px 22px 0;font-family:var(--k);font-style:italic;font-size:clamp(22px,2.3vw,36px);transition:color .3s}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 12px 22px 0;font-family:var(--k);font-style:italic;font-size:clamp(22px,2.3vw,36px);transition:color .3s}
 .acc summary::-webkit-details-marker{display:none}
 .acc summary::after{content:"+";font:300 34px var(--r);color:var(--gold);transition:transform .4s;flex:none}
 .acc details[open] summary::after{transform:rotate(45deg)}
@@ -381,6 +405,9 @@ body.dk{overflow:hidden}
 .sl .ph9{border-radius:34px;border:7px solid #000;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px var(--line);background:#000}
 .sl .ph9 video{width:100%;height:100%;object-fit:cover}
 .sl .cap{font-size:20px;color:var(--mute);text-align:center;margin-top:14px;line-height:1.3}
+.sl .cap b{display:block;margin-top:6px;font-size:18px;color:var(--gold);font-weight:600}
+.sl .yl{position:relative}
+.sl .yl::after{content:"";position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:rgba(10,10,12,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23F7C531'/%3E%3C/svg%3E") 55% 50%/44px no-repeat;border:1px solid rgba(255,255,255,.35)}
 .sl .card{background:var(--bg3);border:1px solid var(--line);border-radius:26px;padding:34px}
 .sl .card h3{font-size:42px;color:var(--gold);margin-bottom:14px}
 .sl .card p{font-size:24px;margin:0}
@@ -414,7 +441,7 @@ body.dk{overflow:hidden}
 .vids,.posts{grid-template-columns:repeat(2,minmax(0,1fr))}
 #rail{display:none}
 }
-@media(max-width:820px){
+@media(max-width:820px){.fw{grid-template-columns:repeat(3,minmax(0,1fr))}
 .split,.club.on,.media2,.camp,.tg2,#menu,.wb{grid-template-columns:minmax(0,1fr)}
 #menu .mi{display:none}
 .phones{justify-content:center}
@@ -422,6 +449,7 @@ body.dk{overflow:hidden}
 .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mvv,.map{grid-template-columns:minmax(0,1fr)}
 .pstrip{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pstrip.one{grid-template-columns:minmax(0,1fr)}
 .md{grid-template-columns:minmax(0,1fr)}
 .md .pic{padding:24px}.md .pic img{max-height:28vh}
 .wr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -433,6 +461,108 @@ body.dk{overflow:hidden}
 }
 @media(max-width:520px){.steps,.cg4,.ci,.vids,.posts,.vgrid,.chs{grid-template-columns:minmax(0,1fr)}#grid,.tg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pc{padding:34px 10px 12px}.pc b{font-size:14px}.tm{padding:14px;min-height:112px}.tm b{font-size:19px}.tm em{font-size:11px;overflow-wrap:anywhere}#menu nav{grid-template-columns:minmax(0,1fr)}header .lg{width:96px}.hb button{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv,.sl .a{opacity:1;transform:none}.wd .w>span{transform:none}}
+
+/* map: De Toledo a Europa */
+.eum{display:grid;grid-template-columns:minmax(250px,330px) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center;margin-top:5vh}
+.eum-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;counter-reset:e}
+.eum-l button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;padding:11px 16px 11px 50px;border-radius:16px;position:relative;transition:background .3s}
+.eum-l button::before{counter-increment:e;content:counter(e,decimal-leading-zero);position:absolute;left:16px;top:14px;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.eum-l button:hover{background:rgba(255,255,255,.04)}
+.eum-l button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.eum-l b{display:block;font-family:var(--k);font-style:italic;font-size:20px;line-height:1.2;color:#fff;transition:color .3s}
+.eum-l small{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.eum-l p{margin:0;max-height:0;overflow:hidden;opacity:0;font-size:15px;line-height:1.45;color:#e1e4e8;transition:max-height .6s var(--ease),opacity .4s,margin .4s}
+.eum-l .on button{background:var(--bg3)}
+.eum-l .on button::before,.eum-l .on b{color:var(--gold)}
+.eum-l .on p{max-height:16em;opacity:1;margin-top:8px}
+.eum-s{position:relative;aspect-ratio:1000/742;border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 45% 45%,#1d2126,#111316 78%);border:1px solid var(--line);isolation:isolate}
+.eum-p{position:absolute;inset:0;transform-origin:50% 55%;transition:transform 1.5s var(--ease);will-change:transform}
+.eum-p::before{content:"";position:absolute;inset:-30%;background:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.4px) 0 0/14px 14px}
+.eum-p svg{position:relative;width:100%;height:100%;display:block;overflow:visible}
+.eum .ct{fill:#202429;stroke:#33383f;stroke-width:.6;transition:fill .8s,stroke .8s}
+.eum .ct.y{fill:#2b3036;stroke:rgba(255,210,77,.38)}
+.eum .ct.h{fill:#3b3a2e;stroke:rgba(255,210,77,.85)}
+.eum .rt{fill:none;stroke:rgba(255,210,77,.2);stroke-width:1.1;stroke-dasharray:2 5;animation:eflow 1.8s linear infinite;transition:stroke .5s,stroke-width .5s}
+.eum .rt.on{stroke:var(--gold);stroke-width:2.2;stroke-dasharray:7 6;filter:drop-shadow(0 0 4px rgba(255,210,77,.9))}
+@keyframes eflow{to{stroke-dashoffset:-14}}
+.eum .pin{fill:#c9a646;transition:fill .4s}
+.eum .pin.sm{fill:rgba(255,210,77,.55)}
+.eum .pin.on,.eum .pin.o{fill:var(--gold)}
+.eum .pu{fill:none;stroke:var(--gold);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:epulse 2.2s ease-out infinite}
+@keyframes epulse{from{transform:scale(1);opacity:.9}to{transform:scale(4.5);opacity:0}}
+.eum .dot{fill:#fff;filter:drop-shadow(0 0 5px var(--gold));transition:opacity .3s}
+.eum .hit{fill:transparent;cursor:pointer}
+.eum-v{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(17,19,22,.85) 100%);z-index:1}
+.eum-o{position:absolute;inset:0;pointer-events:none;z-index:2}
+.eum .bd{position:absolute;width:calc(124px * var(--s,1));height:calc(136px * var(--s,1));margin:calc(-114px * var(--s,1)) 0 0 calc(-62px * var(--s,1));transform:scale(1,0);transform-origin:50% 85%;opacity:0;transition:transform .9s cubic-bezier(.2,1.45,.35,1),opacity .35s}
+.eum .bd.on{transform:none;opacity:1}
+.eum .bd:not(.on) .tag{visibility:hidden}
+@media (max-width:900px){.eum{grid-template-columns:minmax(0,1fr);gap:18px}.eum-s{order:-1;border-radius:20px}.eum-l b{font-size:18px}.eum .tag{font-size:11px;padding:4px 9px}.eum .bd{--s:.7}}
+.eum .bd svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 6px 8px rgba(0,0,0,.45))}
+.eum .bd .sm{animation:smoke 2.4s ease-out infinite;opacity:0}
+@keyframes smoke{0%{transform:translate(0,0) scale(.6);opacity:0}25%{opacity:.8}100%{transform:translate(6px,-22px) scale(1.8);opacity:0}}
+.eum .bd .gl{animation:glow 1.8s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.25}to{opacity:.9}}
+.eum .tag{position:absolute;left:50%;bottom:64%;transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:500;color:var(--gold);background:rgba(17,19,22,.88);border:1px solid rgba(255,210,77,.45);border-radius:999px;padding:5px 11px}
+@media (prefers-reduced-motion:reduce){.eum .rt,.eum .pu,.eum .bd .sm,.eum .bd .gl{animation:none}.eum-p,.eum .bd{transition:none}}
+.sl .eum{position:absolute;left:0;right:0;top:190px;bottom:0;margin:0;grid-template-columns:500px minmax(0,1fr);gap:44px;align-items:stretch}
+.sl .eum-l{justify-content:flex-start;gap:0}
+.sl .eum-l button{padding:7px 18px 7px 58px}
+.sl .eum-l button::before{font-size:16px;left:20px;top:13px}
+.sl .eum-l b{font-size:24px}
+.sl .eum-l small{font-size:17px;margin-top:0}
+.sl .eum-l p{font-size:18px}
+.sl .eum-l .on p{margin-top:6px}
+.sl .eum-s{aspect-ratio:auto;height:100%}
+.sl .eum .bd{--s:1.15}
+.sl .eum .tag{font-size:17px;padding:6px 14px}
+
+.pstrip .pvid{position:relative;cursor:default}
+.pstrip video{width:100%;height:100%;object-fit:cover;display:block}
+.pstrip .pvid figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;font-size:13px;line-height:1.35;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.rts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(14px,1.6vw,28px);margin-top:6vh}
+.rc{margin:0}
+.cg .vf{cursor:default}
+.cg .vf video{width:100%;height:100%;object-fit:cover;display:block}
+.sl .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hacx{margin-top:10vh}
+.hacx .hx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,70px);align-items:end;margin-bottom:28px}
+.hacx h3{font:italic 700 clamp(30px,3.4vw,54px)/1.05 var(--k);margin:12px 0 0}
+.hgal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,15vw,250px);gap:12px}
+.hgal figure{margin:0;border-radius:18px;overflow:hidden;cursor:zoom-in;position:relative;background:#111}
+.hgal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s var(--ease)}
+.hgal figure:hover img{transform:scale(1.05)}
+.hgal .b{grid-column:span 2;grid-row:span 2}.hgal .t{grid-row:span 2}
+.hgal figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;font-size:13px;line-height:1.3;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.fcs{margin-top:12px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.fcs .tr,.fcs .dup{display:flex;gap:12px;width:max-content}
+.fcs .tr{animation:fcs 80s linear infinite}
+.fcs:hover .tr{animation-play-state:paused}
+.fcs figure{margin:0;flex:0 0 clamp(150px,13vw,210px);aspect-ratio:4/5;border-radius:14px;overflow:hidden;cursor:zoom-in}
+.fcs img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes fcs{to{transform:translateX(calc(-50% - 6px))}}
+@media (prefers-reduced-motion:reduce){.fcs{overflow-x:auto}.fcs .tr{animation:none}.fcs .dup{display:none}}
+@media (max-width:900px){.hacx .hx{grid-template-columns:minmax(0,1fr);gap:14px}.hgal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(130px,42vw,230px)}.hgal .b{grid-row:span 1}}
+
+.rc .pv{position:relative}
+.rc video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:28px;border:6px solid #000;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px var(--line);background:#000;display:block}
+.rc .snd{position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.6);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px);transition:background .3s,color .3s}
+.rc .snd:hover,.rc .snd[aria-pressed=true]{background:var(--gold);color:#16181b;border-color:var(--gold)}
+.rc .snd svg{width:20px;height:20px}
+.rc .snd .on{display:none}.rc .snd[aria-pressed=true] .on{display:block}.rc .snd[aria-pressed=true] .off{display:none}
+.rc figcaption{margin-top:16px}
+.rc figcaption b{display:block;font-family:var(--k);font-style:italic;font-size:clamp(19px,1.5vw,24px);line-height:1.2}
+.rc figcaption span{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.rc figcaption a{display:inline-block;margin-top:8px;color:var(--gold);font-size:14px;text-decoration:none;border-bottom:1px solid rgba(255,210,77,.4)}
+@media (max-width:1100px){.rts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.rc{flex:0 0 min(62vw,250px);scroll-snap-align:start}}
+
+.pc.lf{padding:0 0 14px;overflow:hidden}
+.pc.lf .pm{display:block;aspect-ratio:4/5;overflow:hidden;margin:0 0 12px;background:#111}
+.pc.lf .pm video,.pc.lf .pm img{width:100%;height:100%;margin:0;aspect-ratio:auto;object-fit:cover;display:block;transition:transform .8s var(--ease)}
+.pc.lf:hover .pm video,.pc.lf:hover .pm img{transform:scale(1.05)}
+.pc.lf b,.pc.lf small{padding:0 14px}
+.pc.lf .nw{z-index:2}
+@media (min-width:900px){#grid.cut{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}}
 </style>
 </head>
 <body>
@@ -440,7 +570,7 @@ body.dk{overflow:hidden}
 <div id="bar"><i></i></div>
 <div id="cur"></div>
 <header>
-  <a href="#start" aria-label="Back to start"><img class="lg" src="img/logo_white.webp" alt="iO.GENIX"></a>
+  <a href="#start" aria-label="Back to the top"><img class="lg" src="img/logo_white.webp" alt="iO.GENIX"></a>
   <span id="chap">Welcome</span>
   <div class="hb"><button id="pr" title="Present as slides (P)">▶ Present</button><button id="mb" aria-expanded="false" aria-controls="menu">☰ <span class="t">Chapters</span></button></div>
 </header>
@@ -448,20 +578,20 @@ body.dk{overflow:hidden}
 <div id="menu" role="dialog" aria-label="Chapters">
   <button class="x mx" id="mc" aria-label="Close menu">×</button>
   <nav id="mnav"></nav>
-  <div class="mi"><img src="img/l/m_team_black.webp" alt="" loading="lazy"></div>
-  <p class="kh">Keyboard: ← → move between chapters · M opens this menu · P starts the slide presentation</p>
+  <div class="mi"><img src="img/l/r_nave.webp" alt="" loading="lazy"></div>
+  <p class="kh">Keyboard: ← → changes chapter · M opens this menu · P starts the presentation</p>
 </div>
 <div id="fly"><div class="fp"><div class="fl"><img alt=""></div></div><div class="fp"><div class="fl"><img alt=""></div></div><div class="fp"><div class="fl"><img alt=""></div></div></div>
 
 <main>
 <section class="sc wf" id="start" data-t="Welcome">
-  <div class="bgv"><video src="vid/hero.mp4" poster="vid/hero.jpg" muted loop playsinline autoplay preload="auto"></video></div>
+  <div class="bgv"><video src="vid/intro_v7.mp4" poster="vid/intro_v7.jpg" muted loop playsinline autoplay preload="auto"></video></div>
   <div class="shade"></div>
   <div class="in">
     <img class="lg2 rv" src="img/logo_gold.webp" alt="iO.GENIX">
-    <h1 class="wd">Fuel for every <span class="g">game.</span></h1>
-    <p class="lead rv d2">Cutting-edge supplements and fit food, formulated and made in our own factory in Spain. For the pitch, the court, the gym and everyday life.</p>
-    <div class="chips rv d3"><span>Since 2018</span><span>Own factory and R&amp;D lab</span><span>Official supplier of RC Deportivo</span><span>150+ products</span></div>
+    <h1 class="wd">Fuel for every <span class="g">challenge.</span></h1>
+    <p class="lead rv d2">Next-generation supplements and fit food, formulated and made in our own factory in Spain. For the pitch, the court, the gym and everyday life.</p>
+    <div class="chips rv d3"><span>Since 2018</span><span>Our own factory and R&amp;D lab</span><span>150+ products</span></div>
   </div>
   <a class="cue" href="#about">Scroll<i></i></a>
 </section>
@@ -471,15 +601,15 @@ body.dk{overflow:hidden}
     <div class="split">
       <div>
         <span class="lab rv">Who we are</span>
-        <h2 class="wd">Born in a lab. Built for <span class="g">real life.</span></h2>
+        <h2 class="wd">Science for <span class="g">real life.</span></h2>
         <p class="lead rv d2" style="margin-top:26px">iO.GENIX was born in 2018 to formulate, produce and distribute high-quality sports supplements and healthy food. Behind it is AYOLABS, our own manufacturing company in Yuncos (Toledo).</p>
-        <p class="rv d3 mute">We do one thing and we do it in depth: sports nutrition and healthy food, made with the best patents and ingredients, for strength, endurance and team sports.</p>
+        <p class="rv d3 mute">We do one thing, and we do it in depth: sports nutrition and healthy food, with the best patents and ingredients, for strength, endurance and team sports.</p>
       </div>
       <div class="mos rv d2">
-        <figure class="a"><img src="img/l/m_group.webp" alt="Group in iO.GENIX sportswear taking a selfie" loading="lazy"></figure>
-        <figure class="b"><img src="img/l/m_runner.webp" alt="Runner in an iO.GENIX top" loading="lazy"></figure>
-        <figure class="c"><img src="img/l/m_family.webp" alt="Mother and daughters training together" loading="lazy"></figure>
-        <figure class="d"><img src="img/l/m_hoodie2.webp" alt="Man in an iO.GENIX hoodie" loading="lazy"></figure>
+        <figure class="a"><img src="img/l/about_lift.webp" alt="iO.GENIX athlete lifting a barbell in the brand’s T-shirt" loading="lazy" style="object-position:50% 8%"></figure>
+        <figure class="b"><img src="img/l/about_duo_bk.webp" alt="Jesús and Miguel in iO.GENIX T-shirts" loading="lazy" style="object-position:50% 30%"></figure>
+        <figure class="c"><img src="img/l/about_mario.webp" alt="Mario, iO.GENIX athlete, in the brand’s white T-shirt" loading="lazy" style="object-position:50% 30%"></figure>
+        <figure class="d"><img src="img/l/about_miguelmm_bk.webp" alt="Miguel, iO.GENIX athlete, in the studio" loading="lazy" style="object-position:50% 25%"></figure>
       </div>
     </div>
     <div class="stats">
@@ -489,9 +619,9 @@ body.dk{overflow:hidden}
       <div class="stat rv d3"><b data-count="33" data-suf="K+">33K+</b><span>YouTube subscribers</span></div>
     </div>
     <div class="mvv">
-      <article class="rv"><h3>Mission</h3><p>Formulate, produce and distribute high-quality supplements and healthy food, with ingredients and patents backed by science, for every kind of athlete.</p></article>
-      <article class="rv d1"><h3>Vision</h3><p>Be a reference brand in sports nutrition and healthy food, recognised for innovation and the highest manufacturing standards.</p></article>
-      <article class="rv d2"><h3>Values</h3><p>Pick one below to see what it means for us.</p></article>
+      <article class="rv"><h3>Mission</h3><p>To formulate, produce and distribute high-quality supplements and healthy food, with science-backed ingredients and patents, for every kind of athlete.</p></article>
+      <article class="rv d1"><h3>Vision</h3><p>To be a benchmark brand in sports nutrition and healthy food, known for innovation and the highest manufacturing standards.</p></article>
+      <article class="rv d2"><h3>Values</h3><p>Tap each value to see what it means to us.</p></article>
     </div>
     <div class="vals rv" id="vals"></div>
     <p id="vtxt" aria-live="polite"></p>
@@ -499,12 +629,11 @@ body.dk{overflow:hidden}
 </section>
 
 <section class="sc qb" id="evolution" data-t="Evolution">
-  <div class="bgi"><img src="img/l/m_team_black.webp" alt="" loading="lazy"></div>
+  <div class="bgv"><video src="vid/evo_bg.mp4" poster="vid/evo_bg.jpg" muted loop playsinline preload="none"></video></div>
   <div class="shade"></div>
   <div class="in">
     <span class="lab rv">Brand evolution</span>
-    <blockquote class="wd">A brand in evolution: same quality, now more <span class="g">connected</span> to the way you live.</blockquote>
-    <cite class="rv d3">iO.GENIX brand manual, 2026</cite>
+    <blockquote class="wd">A brand in evolution: the same quality, now more <span class="g">connected</span> to the way you live.</blockquote>
   </div>
 </section>
 
@@ -514,30 +643,26 @@ body.dk{overflow:hidden}
     <div class="media2">
       <div>
         <span class="lab rv">Made by us</span>
-        <h2 class="wd">Our own factory. Our own <span class="g">lab.</span></h2>
-        <p class="lead rv d2" style="margin-top:24px">Research, formulation, production, packing and logistics under one roof. Our applied research laboratory develops products that comply with current European regulations, made in a GMP-certified plant.</p>
-        <div class="badges rv d3"><span>GMP certified · SGS</span><span>Own R&amp;D laboratory</span><span>Allergens and intolerances in mind</span><span>Own logistics</span></div>
+        <h2 class="wd">Our factory. Our <span class="g">lab.</span></h2>
+        <p class="lead rv d2" style="margin-top:24px">Research, formulation, production, packing and logistics under one roof. Our applied research lab develops products that meet current European regulations, made in a GMP-certified plant.</p>
+        <div class="badges rv d3"><span>GMP certified · SGS</span><span>Our own R&amp;D lab</span><span>Formulas designed with allergies and intolerances in mind</span><span>Our own logistics</span></div>
       </div>
       <div class="phones rv d2">
-        <figure class="phone"><video src="vid/factory.mp4" poster="vid/factory.jpg" muted loop playsinline preload="none"></video><figcaption>Inside the iO.GENIX factory</figcaption></figure>
-        <figure class="phone"><video src="vid/creapure.mp4" poster="vid/creapure.jpg" muted loop playsinline preload="none"></video><figcaption>Our visit to Creapure®, Germany</figcaption></figure>
+        <a class="phone" href="https://youtu.be/T99jplHz3DM" target="_blank" rel="noopener" aria-label="Watch on YouTube: how we develop our products"><span class="pv"><video src="vid/factory.mp4" poster="vid/factory.jpg" muted loop playsinline preload="none"></video></span><span class="fc">How we develop our products<b>Watch the full video on YouTube ↗</b></span></a>
+        <a class="phone" href="https://www.youtube.com/watch?v=nCDmEafCPSk" target="_blank" rel="noopener" aria-label="Watch on YouTube: our visit to Alzchem, the maker of Creapure®"><span class="pv"><video src="vid/creapure.mp4" poster="vid/creapure.jpg" muted loop playsinline preload="none"></video></span><span class="fc">Our visit to Creapure® in Germany<b>Watch the full video on YouTube ↗</b></span></a>
       </div>
     </div>
     <div class="steps rv" id="steps"></div>
     <p id="stxt" aria-live="polite"></p>
-    <div class="vgrid">
-      <a class="vid rv" href="https://youtu.be/T99jplHz3DM" target="_blank" rel="noopener"><img src="img/l/yt_lab.webp" alt="" loading="lazy"><span><i class="pl"></i><span><small>YouTube</small>How we develop our products</span></span></a>
-      <a class="vid rv d1" href="https://www.youtube.com/watch?v=nCDmEafCPSk" target="_blank" rel="noopener"><img src="img/l/yt_creapure.webp" alt="" loading="lazy"><span><i class="pl"></i><span><small>YouTube</small>Where your creatine comes from: our visit to Alzchem, maker of Creapure®</span></span></a>
-    </div>
   </div>
 </section>
 
 <section class="sc" id="science" data-t="Ingredients">
   <div class="strips" data-s="isoluxe,map,mag3,amino10,intrawork,isoclear"></div>
   <div class="in" style="margin-bottom:6vh">
-    <span class="lab rv">Evidence-based ingredients</span>
-    <h2 class="wd">Patented raw materials, <span class="g">not shortcuts.</span></h2>
-    <p class="lead rv d2" style="margin-top:24px">Before developing a product we study what science says about each ingredient: synergies, doses, timing and contraindications. Then we choose branded raw materials from leading suppliers.</p>
+    <span class="lab rv">Science-backed ingredients</span>
+    <h2 class="wd">Patented raw materials, <span class="g">no shortcuts.</span></h2>
+    <p class="lead rv d2" style="margin-top:24px">Before we develop a product, we study what science says about each ingredient: synergies, doses, timing and contraindications. Then we choose branded raw materials from leading suppliers.</p>
   </div>
   <div class="mq rv"><div id="mq1"></div></div>
   <div class="mq rev rv"><div id="mq2"></div></div>
@@ -549,35 +674,33 @@ body.dk{overflow:hidden}
   <div class="in">
     <span class="lab rv">On the pitch</span>
     <h2 class="wd">Professional football <span class="g">runs on iO.GENIX.</span></h2>
-    <p class="lead rv d2" style="margin-top:20px">Season 2026/27 marks our debut in professional football, with two historic Spanish clubs.</p>
-    <div class="tabs rv d3" role="tablist">
-      <button role="tab" aria-selected="true" aria-controls="c-depor" id="t-depor"><img src="img/l/depor_crest.webp" alt="">RC Deportivo</button>
-      <button role="tab" aria-selected="false" aria-controls="c-eld" id="t-eld"><img src="img/l/eldense_crest.webp" alt="">CD Eldense</button>
-    </div>
-    <div class="club on" id="c-depor" role="tabpanel" aria-labelledby="t-depor">
+    <p class="lead rv d2" style="margin-top:20px">In the 2026/27 season we make our debut in professional football alongside two historic clubs.</p>
+    <div class="club on" id="c-depor">
       <div>
+        <img class="crest" src="img/l/depor_crest.webp" alt="RC Deportivo crest">
         <span class="tag">Official sponsor and supplier · 2026/27</span>
         <h3>RC Deportivo de La Coruña</h3>
-        <p class="mute">Official sponsor and official sports-nutrition supplier of the men's first team and of Dépor ABANCA, the women's first team.</p>
+        <p class="mute">iO.GENIX is the official sponsor and official sports nutrition supplier of the men’s first team and of Dépor ABANCA, the women’s first team.</p>
         <ul>
-          <li>Brand presence at the Estadio ABANCA-RIAZOR</li>
-          <li>Visibility on the club's channels and Dépor Live broadcasts</li>
-          <li>VIP tickets and hospitality, and product supply for the teams</li>
-          <li>Nutrition guides for fans, at the gym and at home</li>
+          <li>Support for both first teams throughout the 2026/27 season</li>
+          <li>Sports nutrition products for the men’s first team and Dépor ABANCA</li>
+          <li>Supplements for training, matches and recovery</li>
+          <li>Nutrition guides for fans, for training at the gym and at home</li>
         </ul>
         <div class="btns"><a class="btn f" href="https://www.rcdeportivo.es/es/noticias/io-genix-se-une-al-depor-como-patrocinador-y-proveedor-oficial-durante-la-temporada-2026-27" target="_blank" rel="noopener">Club announcement</a><a class="btn" href="https://www.instagram.com/p/DdRGk-EFRCf/" target="_blank" rel="noopener">See it on Instagram</a></div>
       </div>
       <div class="cg">
         <figure class="tall"><img src="img/l/depor_poster.webp" alt="RC Deportivo players on the iO.GENIX sponsorship poster" loading="lazy"></figure>
-        <figure><img src="img/l/depor_kit.webp" alt="Deportivo kit with iO.GENIX and club crests" loading="lazy"></figure>
-        <figure><img src="img/l/depor_field.webp" alt="iO.GENIX and Deportivo on the pitch" loading="lazy"></figure>
+        <figure><img src="img/l/depor_kit.webp" alt="Deportivo kit with the iO.GENIX and club crests" loading="lazy"></figure>
+        <figure class="vf"><video src="vid/depor_riazor.mp4" poster="vid/depor_riazor.jpg" muted loop playsinline preload="none" aria-label="Deportivo match at Riazor with iO.GENIX LED boards and rings"></video></figure>
       </div>
     </div>
-    <div class="club" id="c-eld" role="tabpanel" aria-labelledby="t-eld">
+    <div class="club on" id="c-eld">
       <div>
+        <img class="crest" src="img/l/eldense_crest.webp" alt="CD Eldense crest">
         <span class="tag">Commercial partner · 2026/27</span>
         <h3>CD Eldense</h3>
-        <p class="mute">iO.GENIX joins the Eldense project as a commercial partner and supplies its products to the first team, supporting players in preparation and recovery all season.</p>
+        <p class="mute">iO.GENIX joins the Eldense project as a commercial partner and supplies its products to the first team, supporting the players’ preparation and recovery all season long.</p>
         <ul>
           <li>Product supply for the first team</li>
           <li>Our first step into professional football</li>
@@ -585,9 +708,9 @@ body.dk{overflow:hidden}
         <div class="btns"><a class="btn f" href="https://www.cdeldense.es/noticias/iogenix-se-suma-al-proyecto-del-cd-eldense-como-nuevo-socio-comercial" target="_blank" rel="noopener">Club announcement</a></div>
       </div>
       <div class="cg e">
-        <figure style="aspect-ratio:16/9"><img src="img/l/eldense_sign.webp" alt="iO.GENIX and CD Eldense signing, with Whey 80 and Intra Work on the table" loading="lazy"></figure>
-        <figure style="aspect-ratio:4/5"><img src="img/l/eldense_port.webp" alt="Signing in front of the illuminated Eldense crest" loading="lazy"></figure>
-        <figure style="aspect-ratio:4/5"><img src="img/l/m_shaker_ball.webp" alt="Shaker and football on the grass" loading="lazy"></figure>
+        <figure style="aspect-ratio:16/9"><img src="img/l/eldense_sign.webp" alt="Signing between iO.GENIX and CD Eldense, with Whey 80 and Intra Work on the table" loading="lazy"></figure>
+        <figure class="vf" style="aspect-ratio:4/5"><video src="vid/eldense_vest.mp4" poster="vid/eldense_vest.jpg" muted loop playsinline preload="none" aria-label="Eldense first-team players in the dressing room with their iO.GENIX shakes"></video></figure>
+        <figure style="aspect-ratio:4/5"><img src="img/l/eldense_alianza.webp" alt="“New alliance” poster from iO.GENIX and CD Eldense" loading="lazy"></figure>
       </div>
     </div>
   </div>
@@ -600,18 +723,32 @@ body.dk{overflow:hidden}
     <div class="media2">
       <div>
         <span class="lab rv">On the court</span>
-        <h2 class="wd">Padel, with a <span class="g">world no. 1.</span></h2>
-        <div class="hac rv d2"><img src="img/l/hac_logo.webp" alt="HAC Sport Center logo"><p class="lead" style="margin:0">Our padel home is <b>HAC Sport Center</b> in Numancia de la Sagra (Toledo): four padel courts, two tennis courts and a 300 m² gym.</p></div>
-        <div class="legend rv d3"><img src="img/l/hac_horacio.webp" alt="Horacio Álvarez Clementi" data-zoom><div><b>Horacio Álvarez Clementi</b><p>Padel world no. 1 from 1988 to 1991 and head of the club's academy.</p></div></div>
-        <div class="btns rv d4" style="margin-top:24px"><a class="btn f" href="https://www.youtube.com/watch?v=jrkFc2VjGB8" target="_blank" rel="noopener">Watch the class with Horacio</a><a class="btn" href="https://hacsportcenter.com/" target="_blank" rel="noopener">HAC Sport Center</a><a class="btn" href="https://tienda.iogenixnutrition.com/blog/nutricion-para-padel/" target="_blank" rel="noopener">Padel nutrition guide</a></div>
+        <h2 class="wd">Padel, alongside a <span class="g">world no. 1.</span></h2>
+        <div class="hac rv d2"><img src="img/l/hac_logo.webp" alt="HAC Sport Center logo"><p class="lead" style="margin:0">In padel, we play at home: <b>HAC Sport Center</b> in Numancia de la Sagra (Toledo), with four padel courts, two tennis courts and a 300 m² gym.</p></div>
+        <div class="legend rv d3"><img src="img/l/hac_horacio.webp" alt="Horacio Álvarez Clementi" data-zoom><div><b>Horacio Álvarez Clementi</b><p>World no. 1 in padel from 1988 to 1991 and head of the club’s academy.</p></div></div>
+        <div class="btns rv d4" style="margin-top:24px"><a class="btn f" href="https://www.youtube.com/watch?v=jrkFc2VjGB8" target="_blank" rel="noopener">Watch the class with Horacio</a><a class="btn" href="https://tienda.iogenixnutrition.com/blog/nutricion-para-padel/" target="_blank" rel="noopener">Padel nutrition guide</a></div>
       </div>
       <figure class="phone rv d2"><video src="vid/padel.mp4" poster="vid/padel.jpg" muted loop playsinline preload="none"></video><figcaption>iO.GENIX at HAC Sport Center</figcaption></figure>
     </div>
-    <div class="pstrip">
+    <div class="pstrip one">
       <figure class="rv"><img src="img/l/hac_court.webp" alt="iO.GENIX banners on the padel court" loading="lazy"></figure>
-      <figure class="rv d1"><img src="img/l/padel_shot.webp" alt="Padel player hitting a shot" loading="lazy"></figure>
-      <figure class="rv d2"><img src="img/l/padel_net.webp" alt="Padel players at the net" loading="lazy"></figure>
-      <figure class="rv d3"><img src="img/l/padel_woman.webp" alt="Padel player at the net" loading="lazy"></figure>
+    </div>
+    <div class="hacx">
+      <div class="hx">
+        <div><span class="lab rv">HAC Pádel Academy</span><h3 class="rv d1">The next generation grows <span class="g">with iO.GENIX.</span></h3></div>
+        <p class="mute rv d2" style="margin:0">Young players and coaches at the HAC academy wear iO.GENIX at every session, every tournament and every podium, from the Spanish junior championship to the NextGen circuit.</p>
+      </div>
+      <div class="hgal">
+        <figure class="b rv"><img src="img/h/hac_team.webp" alt="The full HAC junior academy in iO.GENIX kit, in front of the brand’s banners" loading="lazy"><figcaption>HAC junior academy</figcaption></figure>
+        <figure class="t rv d1"><img src="img/h/hac_directors.webp" alt="Horacio Álvarez Clementi and the HAC Pádel Academy management in iO.GENIX hoodies" loading="lazy"><figcaption>HAC Pádel Academy management</figcaption></figure>
+        <figure class="rv d2"><img src="img/h/hac_nextgen.webp" alt="Academy players at the NextGen Pádel tournament in iO.GENIX tracksuits" loading="lazy"><figcaption>NextGen Pádel tournament</figcaption></figure>
+        <figure class="rv d3"><img src="img/h/hac_kids.webp" alt="HAC academy FMP Masters champions with iO.GENIX" loading="lazy"><figcaption>FMP Masters: U14 and U10 champions</figcaption></figure>
+        <figure class="rv"><img src="img/h/hac_flag.webp" alt="Academy players with the HAC and iO.GENIX flag" loading="lazy"><figcaption>Spanish junior championship</figcaption></figure>
+        <figure class="rv d1"><img src="img/h/hac_smash.webp" alt="Academy player hitting a smash in an iO.GENIX shirt" loading="lazy"></figure>
+        <figure class="rv d2"><img src="img/h/hac_fep.webp" alt="HAC academy group at the Spanish junior championship" loading="lazy"></figure>
+        <figure class="rv d3"><img src="img/h/hac_podium.webp" alt="Tournament podium at HAC in front of the iO.GENIX photocall" loading="lazy"><figcaption>Podiums at HAC Sport Center</figcaption></figure>
+      </div>
+      <div class="fcs" aria-label="HAC Future Champions posters"><div class="tr"><figure><img src="img/h/hac_staff.webp" alt="“The people behind the HAC method” poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/hac_horacio_p.webp" alt="Horacio Álvarez Clementi poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/hac_alvaro_p.webp" alt="Álvaro Rubio poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/hac_alberto_p.webp" alt="Alberto Cárdenas poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_00.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_01.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_02.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_03.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_04.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_05.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_06.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_07.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_08.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_09.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_10.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_11.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_12.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_13.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><figure><img src="img/h/fc_14.webp" alt="HAC Future Champions poster, with the iO.GENIX logo" loading="lazy"></figure><span class="dup" aria-hidden="true"><figure><img src="img/h/hac_staff.webp" alt="" loading="lazy"></figure><figure><img src="img/h/hac_horacio_p.webp" alt="" loading="lazy"></figure><figure><img src="img/h/hac_alvaro_p.webp" alt="" loading="lazy"></figure><figure><img src="img/h/hac_alberto_p.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_00.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_01.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_02.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_03.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_04.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_05.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_06.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_07.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_08.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_09.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_10.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_11.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_12.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_13.webp" alt="" loading="lazy"></figure><figure><img src="img/h/fc_14.webp" alt="" loading="lazy"></figure></span></div></div>
     </div>
   </div>
 </section>
@@ -621,21 +758,40 @@ body.dk{overflow:hidden}
     <div class="media2">
       <div>
         <span class="lab rv">Everyday athletes</span>
-        <h2 class="wd">Where people <span class="g">train,</span> we are.</h2>
-        <p class="lead rv d2" style="margin-top:24px">Present in France, which builds brand recognition within Fitness Park, and since 2024 the first supplement brand available in every Fitness Park gym in Spain. We celebrate with their communities and run challenges with our athletes.</p>
-        <div class="btns rv d3"><a class="btn" href="https://www.instagram.com/reel/DgiDGuPheLT/" target="_blank" rel="noopener">Fitness Park Puerto Venecia, 5 years</a><a class="btn" href="https://www.instagram.com/reel/DgxHP5VplGI/" target="_blank" rel="noopener">The challenge</a></div>
+        <h2 class="wd">Wherever people <span class="g">train,</span> we’re there.</h2>
+        <p class="lead rv d2" style="margin-top:24px">Since 2024 we have been the first supplement brand in every Fitness Park gym in Spain. We celebrate with their communities and run challenges with our athletes.</p>
+        <img class="fplogo rv d3" src="img/l/fitnesspark_logo.svg" alt="Fitness Park" width="1002" height="204">
       </div>
       <div class="phones rv d2">
         <figure class="phone"><video src="vid/fitpark.mp4" poster="vid/fitpark.jpg" muted loop playsinline preload="none"></video><figcaption>Fitness Park Zaragoza, 5th anniversary</figcaption></figure>
         <figure class="phone"><video src="vid/challenge.mp4" poster="vid/challenge.jpg" muted loop playsinline preload="none"></video><figcaption>Valeria vs Mireia challenge</figcaption></figure>
       </div>
     </div>
-    <div class="map">
-      <div class="rv"><b>Spain</b><span>Online shop with 24–48 h delivery, specialist stores, Fitness Park gyms and the Decathlon marketplace.</span></div>
-      <div class="rv d1"><b>France</b><span>Specialist stores in Lescar, Castres, Montpellier and Oyonnax.</span></div>
-      <div class="rv d2"><b>Europe</b><span>Points of sale in Greece, a distributor in Cyprus and delivery to 14 countries.</span></div>
+  </div>
+</section>
+
+<section class="sc" id="retos" data-t="Challenges and documentaries">
+  <div class="in">
+    <span class="lab rv">Challenges and documentaries</span>
+    <h2 class="wd">We tell it <span class="g">for real.</span></h2>
+    <p class="lead rv d2" style="margin-top:22px;max-width:58ch">Challenges between our athletes, short documentaries and everyday life at the gym, just as we share them on social media. Tap the speaker to hear them.</p>
+    <div class="rts">
+      <figure class="rc rv d1"><div class="pv"><video src="vid/reto_jm.mp4" poster="vid/reto_jm.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Listen: Jesús vs Miguel"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button></div><figcaption><b>Jesús vs Miguel</b><span>Pull-up challenge</span><a href="https://www.instagram.com/reel/DgUq0KSILqM/" target="_blank" rel="noopener">Watch on Instagram</a></figcaption></figure>
+      <figure class="rc rv d2"><div class="pv"><video src="vid/doc_empezar.mp4" poster="vid/doc_empezar.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Listen: Mario and Miguel"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button></div><figcaption><b>Mario and Miguel</b><span>“This is just the beginning”, short documentary</span><a href="https://www.instagram.com/reel/DgubnOmOafQ/" target="_blank" rel="noopener">Watch on Instagram</a></figcaption></figure>
+      <figure class="rc rv d3"><div class="pv"><video src="vid/doc_training.mp4" poster="vid/doc_training.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Listen: Jesús × Miguel"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button></div><figcaption><b>Jesús × Miguel</b><span>Training Day</span></figcaption></figure>
+      <figure class="rc rv d4"><div class="pv"><video src="vid/reto_banca.mp4" poster="vid/reto_banca.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Listen: Bench press challenge"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button></div><figcaption><b>Bench press challenge</b><span>How many reps can you do?</span></figcaption></figure>
+      <figure class="rc rv d2"><div class="pv"><video src="vid/reto_tipos.mp4" poster="vid/reto_tipos.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Listen: Types of people at the gym"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button></div><figcaption><b>Types of people at the gym</b><span>Filmed at Fitness Park. Which one are you?</span></figcaption></figure>
+      <figure class="rc rv d4"><div class="pv"><video src="vid/doc_fittest.mp4" poster="vid/doc_fittest.jpg" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-pressed="false" aria-label="Listen: The Fittest Managers"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button></div><figcaption><b>The Fittest Managers</b><span>How we choose our hybrid athletes</span><a href="https://www.instagram.com/reel/DfSCLL2E2JA/" target="_blank" rel="noopener">Watch on Instagram</a></figcaption></figure>
     </div>
-    <div class="flags rv"><span>Spain</span><span>France</span><span>Belgium</span><span>Luxembourg</span><span>Germany</span><span>Netherlands</span><span>Italy</span><span>Austria</span><span>Croatia</span><span>Slovenia</span><span>Czechia</span><span>Hungary</span><span>Poland</span><span>Ireland</span></div>
+  </div>
+</section>
+
+<section class="sc" id="map" data-t="Where to find us">
+  <div class="in">
+    <span class="lab rv">Where to find us</span>
+    <h2 class="wd">From Toledo <span class="g">to Europe.</span></h2>
+    <p class="lead rv d2" style="margin-top:22px;max-width:60ch">We make everything in Toledo, and from here we reach clubs, gyms, shops and athletes all over Europe. Hover over the map or pick a stop.</p>
+    <div class="eum rv d3" id="eumw"></div>
   </div>
 </section>
 
@@ -644,12 +800,12 @@ body.dk{overflow:hidden}
   <div class="in">
     <div class="rowh">
       <div><span class="lab rv">Product universe</span>
-      <h2 class="wd">150+ products. <span class="g">One standard.</span></h2></div>
-      <p class="rv d2 mute" style="max-width:40ch;margin:0">Filter by goal and tap any product to open its sheet, see the full infographic and go to the shop.</p>
+      <h2 class="wd">150+ products. <span class="g" style="display:block">One standard.</span></h2></div>
+      <p class="rv d2 mute" style="max-width:40ch;margin:0">Filter by goal and tap any product to see its details, the full infographic and the link to the shop.</p>
     </div>
     <div class="fil rv" id="fil"></div>
     <div id="grid" class="cut"></div>
-    <div class="more rv"><button class="btn f" id="more">View the full catalogue</button></div>
+    <div class="more rv"><button class="btn f" id="more">See the full catalogue</button></div>
     <div class="lines rv"><span>Product lines:</span><b>Professional Series</b><b>MVP Series</b><b>Luxury</b><b>Delicious</b><b>Healthy Series</b><b>Vegan</b><b>Work Out Elite</b></div>
   </div>
 </section>
@@ -658,7 +814,7 @@ body.dk{overflow:hidden}
   <div class="in">
     <span class="lab rv">Flavour lab</span>
     <h2 class="wd">Pioneers in <span class="g">flavour.</span></h2>
-    <p class="lead rv d2" style="margin-top:22px">Pioneers in protein and amino acid flavour development, from real Petazeta® popping candy in our creatine to childhood classics in a shaker. Tap a flavour.</p>
+    <p class="lead rv d2" style="margin-top:22px">Pioneers in protein and amino acid flavours: from real Petazeta® popping candy in our creatine to childhood classics in a shaker.</p>
     <div class="fw" id="fw"></div>
     <p id="ftxt" aria-live="polite"></p>
   </div>
@@ -668,7 +824,7 @@ body.dk{overflow:hidden}
   <div class="in">
     <span class="lab rv">Team iO.GENIX</span>
     <h2 class="wd">From the Olympic podium <span class="g">to your gym.</span></h2>
-    <p class="lead rv d2" style="margin-top:22px">Champions, coaches and creators who use, test and help develop our products. Follow them to keep learning about nutrition and training.</p>
+    <p class="lead rv d2" style="margin-top:22px">Champions, coaches and creators who use, test and help develop our products. Follow them and learn about nutrition and training.</p>
     <div class="tg" id="tg"></div>
     <div class="tg2">
       <figure class="rv"><img src="img/l/m_track.webp" alt="Athlete resting on a running track with Isolate Professional" loading="lazy"></figure>
@@ -680,8 +836,8 @@ body.dk{overflow:hidden}
 <section class="sc blk" id="world" data-t="iO.GENIX World">
   <div class="in">
     <span class="lab rv">iO.GENIX World</span>
-    <h2 class="wd">An open channel, <span class="g">100% free.</span></h2>
-    <p class="lead rv d2" style="margin-top:22px">Training, nutrition and the story behind every product, published every week on our channels. Tap any channel.</p>
+    <h2 class="wd">Open content, <span class="g">100% free.</span></h2>
+    <p class="lead rv d2" style="margin-top:22px">Training, nutrition and everything behind each product, every week on our channels. Jump into your favourite.</p>
     <div class="wb">
       <a class="bn rv" href="https://www.instagram.com/io.genix/" target="_blank" rel="noopener"><img src="img/l/world_ig.webp" alt="iO.GENIX Instagram banner" loading="lazy"><span><span><b>Instagram</b><small>@io.genix · launches, athletes and giveaways</small></span><i>Follow ↗</i></span></a>
       <a class="bn rv d1" href="https://www.youtube.com/@IoGenixnutrition" target="_blank" rel="noopener"><img src="img/l/world_yt.webp" alt="iO.GENIX YouTube banner" loading="lazy"><span><span><b>YouTube</b><small>33.8K subscribers · 960+ videos and the podcast</small></span><i>Watch ↗</i></span></a>
@@ -691,7 +847,7 @@ body.dk{overflow:hidden}
     <div class="chs">
       <a class="chl rv" href="https://www.facebook.com/iogenixnutrition" target="_blank" rel="noopener"><span class="ic">f</span><span><b>Facebook</b><small>News, launches and offers</small></span></a>
       <a class="chl rv d1" href="https://tienda.iogenixnutrition.com/content/91-tertulia-del-fitness" target="_blank" rel="noopener"><img src="img/l/tertulia.webp" alt=""><span><b>Tertulia del Fitness</b><small>Podcast with Roberto del Amo and Nabil Antxía</small></span></a>
-      <a class="chl rv d2" href="https://t.me/joinchat/AAAAAFIT9G8WD5w-M_Qn0Q" target="_blank" rel="noopener"><span class="ic">✈</span><span><b>Telegram</b><small>Alerts and exclusive drops</small></span></a>
+      <a class="chl rv d2" href="https://t.me/joinchat/AAAAAFIT9G8WD5w-M_Qn0Q" target="_blank" rel="noopener"><span class="ic">✈</span><span><b>Telegram</b><small>Exclusive alerts and launches</small></span></a>
       <a class="chl rv d3" href="https://x.com/iogenix" target="_blank" rel="noopener"><span class="ic">X</span><span><b>X</b><small>@iogenix</small></span></a>
     </div>
     <h3 class="subh rv">On YouTube</h3>
@@ -706,53 +862,39 @@ body.dk{overflow:hidden}
 
 <section class="sc" id="wear" data-t="Fit Wear">
   <div class="in">
-    <span class="lab rv">Fit Wear and merchandising</span>
+    <span class="lab rv">Fit Wear and merchandise</span>
     <h2 class="wd">Wear the <span class="g">brand.</span></h2>
-    <p class="lead rv d2" style="margin-top:22px">Black essentials with clean branding: hoodies, tees, tops, shorts and accessories, plus an extensive merchandising range. This season, our World Cup 2026 special-edition shirt comes free with orders over €129.</p>
+    <p class="lead rv d2" style="margin-top:22px">Black basics with a clean design: hoodies, T-shirts, tops, shorts and accessories, plus a wide range of merchandise.</p>
     <div class="wr">
-      <figure class="rv"><div class="ph"><img src="img/l/m_hoodie.webp" alt="iO.GENIX hoodie" loading="lazy"></div></figure>
-      <figure class="rv d1"><div class="ph"><img src="img/l/m_team_black.webp" alt="Team in iO.GENIX black sportswear" loading="lazy"></div><figcaption>Training collection</figcaption></figure>
-      <figure class="rv d2"><video src="vid/mundial.mp4" poster="vid/mundial.jpg" muted loop playsinline preload="none"></video><figcaption>World Cup 2026 special-edition shirt</figcaption></figure>
+      <figure class="rv"><div class="ph"><img src="img/l/wear_tee.webp" alt="Black basic iO.GENIX T-shirt" loading="lazy" style="object-position:50% 20%"></div></figure>
+      <figure class="rv d1"><div class="ph"><img src="img/l/wear_black.webp" alt="Black iO.GENIX hoodie" loading="lazy" style="object-position:50% 20%"></div><figcaption>Training collection</figcaption></figure>
+      <figure class="rv d2"><video src="vid/mundial.mp4" poster="vid/mundial.jpg" muted loop playsinline preload="none"></video><figcaption>2026 World Cup special edition shirt</figcaption></figure>
     </div>
-    <div class="btns rv" style="margin-top:26px"><a class="btn f" href="https://www.instagram.com/reel/DZfDFGrDLns/" target="_blank" rel="noopener">See the World Cup shirt</a><a class="btn" href="https://tienda.iogenixnutrition.com/busqueda?controller=search&amp;s=camiseta" target="_blank" rel="noopener">Shop Fit Wear</a></div>
   </div>
 </section>
 
-<section class="sc wf alt" id="care" data-t="Customer experience">
-  <div class="in">
-    <span class="lab rv">Customer experience</span>
-    <h2 class="wd">Easy to buy, <span class="g">easy to love.</span></h2>
-    <div class="cg4">
-      <div class="cc rv"><b>24–48 h</b><p>Delivery on mainland Spain, handled by our own logistics.</p></div>
-      <div class="cc rv d1"><b>€49</b><p>Free shipping from €49 on mainland Spain and the Balearic Islands.</p></div>
-      <div class="cc rv d2"><b>Points</b><p>Every order earns loyalty points: 1 point = €0.10 off your next order.</p></div>
-      <div class="cc rv d3"><b>1:1</b><p>Personal advice by WhatsApp and email, and a welcome discount for newsletter subscribers.</p></div>
-    </div>
-    <div class="pay rv"><span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Bizum</span><span>SeQura</span><span>Amazon Pay</span></div>
-  </div>
-</section>
 
-<section class="sc wf" id="partner" data-t="Why partner">
+<section class="sc wf" id="partner" data-t="Why partner with us">
   <div class="in">
-    <span class="lab rv">For clubs, gyms and retailers</span>
+    <span class="lab rv">For clubs, gyms and shops</span>
     <h2 class="wd">Why partner with <span class="g">iO.GENIX.</span></h2>
     <div class="acc rv">
-      <details open><summary>We make it ourselves</summary><p>Own GMP-certified factory and R&amp;D laboratory: control over quality, stock, lead times and custom developments.</p></details>
-      <details><summary>A catalogue for every athlete</summary><p>150+ products across sports nutrition, health and fit food, with premium lines, vegan options and constant launches.</p></details>
-      <details><summary>Proven in professional sport</summary><p>Official supplier of RC Deportivo, partner of CD Eldense and HAC Sport Center, with a team of champions and coaches.</p></details>
-      <details><summary>Marketing that moves product</summary><p>In-house photo, video and social content, and a community of 33K+ YouTube subscribers.</p></details>
-      <details><summary>Own logistics</summary><p>Our own warehouse and distribution: 24–48 h delivery in Spain and shipping to 14 European countries.</p></details>
+      <details open><summary>We make it ourselves</summary><p>Our own GMP-certified factory and R&amp;D lab: control over quality, stock, lead times and custom developments.</p></details>
+      <details><summary>A catalogue for every athlete</summary><p>150+ sports nutrition, health and fit food products, with premium lines, vegan options and constant launches.</p></details>
+      <details><summary>Proven in professional sport</summary><p>Official supplier to RC Deportivo and partner of CD Eldense and HAC Sport Center, with a team of champions and coaches.</p></details>
+      <details><summary>Marketing that sells</summary><p>In-house photography, video and social media, plus a community of 33K+ YouTube subscribers.</p></details>
+      <details><summary>Our own logistics</summary><p>Our own warehouse and distribution: 24–48 h delivery in Spain and shipping to 14 European countries.</p></details>
     </div>
     <div class="btns rv" style="margin-top:32px"><a class="btn f" href="mailto:info@iogenixnutrition.com">Talk to us</a><a class="btn" href="https://tienda.iogenixnutrition.com/" target="_blank" rel="noopener">Visit the shop</a></div>
   </div>
 </section>
 
 <section class="sc" id="contact" data-t="Contact">
-  <div class="bgv"><video src="vid/hero.mp4" poster="vid/hero.jpg" muted loop playsinline preload="none"></video></div>
+  <div class="bgv"><video src="vid/outro_v2.mp4" poster="vid/outro_v2.jpg" muted loop playsinline preload="none"></video></div>
   <div class="shade b"></div>
   <div class="in">
     <img src="img/logo_gold.webp" alt="iO.GENIX" class="rv" style="width:clamp(160px,18vw,280px);margin:0 auto 6vh">
-    <blockquote class="wd">Success is when preparation and opportunity <span class="g">meet.</span></blockquote>
+    <blockquote class="wd">Success comes when preparation meets <span class="g">opportunity.</span></blockquote>
     <div class="ci">
       <div class="rv"><small>Shop</small><a href="https://tienda.iogenixnutrition.com/" target="_blank" rel="noopener">tienda.iogenixnutrition.com</a></div>
       <div class="rv d1"><small>Email</small><a href="mailto:info@iogenixnutrition.com">info@iogenixnutrition.com</a></div>
@@ -770,12 +912,12 @@ body.dk{overflow:hidden}
 <div class="stage" id="stage">
 
 <section class="sl" data-t="Welcome">
-  <div class="bg"><video src="vid/hero.mp4" poster="vid/hero.jpg" muted loop playsinline preload="none"></video></div><div class="sh"></div>
+  <div class="bg"><video src="vid/intro_v7.mp4" poster="vid/intro_v7.jpg" muted loop playsinline preload="none"></video></div><div class="sh"></div>
   <div class="z">
     <div class="col" style="left:0;width:1000px">
       <img class="a" src="img/logo_gold.webp" alt="iO.GENIX" style="width:400px;margin-bottom:56px">
-      <h1 class="a" style="--d:1">Fuel for every <span class="g">game.</span></h1>
-      <p class="a" style="--d:2;margin-top:36px;width:860px">Cutting-edge supplements and fit food, formulated and made in our own factory in Spain.</p>
+      <h1 class="a" style="--d:1">Fuel for every <span class="g">challenge.</span></h1>
+      <p class="a" style="--d:2;margin-top:36px;width:860px">Next-generation supplements and fit food, formulated and made in our own factory in Spain.</p>
     </div>
     <div class="pf a" style="--d:2;left:1210px;top:20px;width:330px"><img src="img/c/isolate.webp" alt=""></div>
     <div class="pf a" style="--d:3;left:1080px;top:470px;width:220px"><img src="img/c/crealuxe.webp" alt=""></div>
@@ -787,14 +929,14 @@ body.dk{overflow:hidden}
   <div class="z">
     <div class="col" style="left:0;width:800px">
       <span class="lab a">Who we are</span>
-      <h2 class="a" style="--d:1">Born in a lab. Built for <span class="g">real life.</span></h2>
-      <p class="a" style="--d:2;margin-top:34px">Since 2018 we formulate, produce and distribute sports supplements and healthy food. Behind the brand is AYOLABS, our own manufacturing company in Yuncos (Toledo).</p>
-      <p class="a sm" style="--d:3;color:var(--mute)">Specialised in one sector, to offer the best products and stay in tune with every trend.</p>
+      <h2 class="a" style="--d:1">Science for <span class="g">real life.</span></h2>
+      <p class="a" style="--d:2;margin-top:34px">Since 2018 we have formulated, produced and distributed sports supplements and healthy food. Behind the brand is AYOLABS, our own manufacturing company in Yuncos (Toledo).</p>
+      <p class="a sm" style="--d:3;color:var(--mute)">Specialised in one sector, to offer the best products and stay on top of every trend.</p>
     </div>
     <div class="a" style="--d:2;position:absolute;left:900px;right:0;top:0;bottom:0;display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:18px">
-      <div class="ph" style="grid-row:span 2"><img src="img/l/m_group.webp" alt=""></div>
-      <div class="ph"><img src="img/l/m_runner.webp" alt=""></div>
-      <div class="ph"><img src="img/l/m_family.webp" alt=""></div>
+      <div class="ph" style="grid-row:span 2"><img src="img/l/about_duo_bk.webp" alt="" style="object-position:50% 30%"></div>
+      <div class="ph"><img src="img/l/about_lift.webp" alt="" style="object-position:50% 8%"></div>
+      <div class="ph"><img src="img/l/about_mario.webp" alt="" style="object-position:50% 30%"></div>
     </div>
   </div>
 </section>
@@ -803,7 +945,7 @@ body.dk{overflow:hidden}
   <div class="dstrip"><div><img src="img/i/whey80.webp" alt=""></div><div><img src="img/i/crealuxe.webp" alt=""></div><div><img src="img/i/isolate.webp" alt=""></div><div><img src="img/i/hydra.webp" alt=""></div><div><img src="img/i/tender.webp" alt=""></div><div><img src="img/i/wheynova.webp" alt=""></div></div>
   <div class="z">
     <span class="lab a">In numbers</span>
-    <h2 class="a" style="--d:1;width:1200px">A Spanish brand, <span class="g">growing across Europe.</span></h2>
+    <h2 class="a" style="--d:1;width:1200px">A Spanish brand <span class="g">growing across Europe.</span></h2>
     <div style="position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:40px;border-top:1px solid var(--line);padding-top:44px">
       <div class="a" style="--d:2"><b class="dn" data-count="2018" data-plain style="font:italic 700 118px/1 var(--k);color:var(--gold);display:block">2018</b><p class="sm" style="margin:18px 0 0">Founded in Spain</p></div>
       <div class="a" style="--d:3"><b class="dn" data-count="150" data-suf="+" style="font:italic 700 118px/1 var(--k);color:var(--gold);display:block">150+</b><p class="sm" style="margin:18px 0 0">Supplements, fit food and Fit Wear</p></div>
@@ -813,12 +955,12 @@ body.dk{overflow:hidden}
   </div>
 </section>
 
-<section class="sl" data-t="Mission, vision, values">
+<section class="sl" data-t="Mission, vision and values">
   <div class="z" style="display:grid;grid-template-columns:640px 1fr;gap:70px">
     <div style="display:flex;flex-direction:column;justify-content:center;gap:26px">
       <span class="lab a" style="margin:0">What drives us</span>
-      <div class="card a" style="--d:1"><h3>Mission</h3><p>Formulate, produce and distribute high-quality supplements and healthy food, backed by science, for every kind of athlete.</p></div>
-      <div class="card a" style="--d:2"><h3>Vision</h3><p>Be a reference brand in sports nutrition and healthy food, recognised for innovation and the highest manufacturing standards.</p></div>
+      <div class="card a" style="--d:1"><h3>Mission</h3><p>To formulate, produce and distribute high-quality, science-backed supplements and healthy food for every kind of athlete.</p></div>
+      <div class="card a" style="--d:2"><h3>Vision</h3><p>To be a benchmark brand in sports nutrition and healthy food, known for innovation and the highest manufacturing standards.</p></div>
     </div>
     <div style="display:flex;flex-direction:column;justify-content:center">
       <h2 class="a" style="--d:1;font-size:80px;margin-bottom:34px">Our <span class="g">values</span></h2>
@@ -828,11 +970,10 @@ body.dk{overflow:hidden}
 </section>
 
 <section class="sl" data-t="Brand evolution">
-  <div class="bg"><img src="img/l/m_team_black.webp" alt=""></div><div class="sh"></div>
-  <div class="z"><div class="col" style="left:0;width:1200px">
+  <div class="bg"><video src="vid/evo_bg.mp4" poster="vid/evo_bg.jpg" muted loop playsinline preload="none"></video></div><div class="sh"></div>
+  <div class="z"><div class="col" style="left:0;width:1300px">
     <span class="lab a">Brand evolution</span>
-    <h2 class="a" style="--d:1;font-size:104px">A brand in evolution: same quality, now more <span class="g">connected</span> to the way you live.</h2>
-    <p class="a sm" style="--d:2;margin-top:36px;color:var(--mute)">iO.GENIX brand manual, 2026</p>
+    <h2 class="a" style="--d:1;font-size:104px">A brand in evolution: the same quality, now more <span class="g">connected</span> to the way you live.</h2>
   </div></div>
 </section>
 
@@ -840,25 +981,21 @@ body.dk{overflow:hidden}
   <div class="z">
     <div class="col" style="left:0;width:820px">
       <span class="lab a">Made by us</span>
-      <h2 class="a" style="--d:1">Our own factory. Our own <span class="g">lab.</span></h2>
+      <h2 class="a" style="--d:1">Our factory. Our <span class="g">lab.</span></h2>
       <p class="a" style="--d:2;margin-top:30px">Research, formulation, production, packing and logistics under one roof, in a GMP-certified plant.</p>
       <div class="a" style="--d:3;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px" id="dsteps"></div>
     </div>
-    <div class="a" style="--d:2;position:absolute;left:900px;top:0;width:340px"><div class="ph9" style="height:604px"><video src="vid/factory.mp4" poster="vid/factory.jpg" muted loop playsinline preload="none"></video></div><div class="cap">Inside the iO.GENIX factory</div></div>
-    <div class="a" style="--d:3;position:absolute;right:0;top:120px;width:340px"><div class="ph9" style="height:604px"><video src="vid/creapure.mp4" poster="vid/creapure.jpg" muted loop playsinline preload="none"></video></div><div class="cap">Our visit to Creapure®, Germany</div></div>
+    <div class="a" style="--d:2;position:absolute;left:900px;top:0;width:340px"><a class="ph9 yl" href="https://youtu.be/T99jplHz3DM" target="_blank" rel="noopener" style="display:block;height:604px"><video src="vid/factory.mp4" poster="vid/factory.jpg" muted loop playsinline preload="none"></video></a><div class="cap">How we develop our products<b>Watch on YouTube ↗</b></div></div>
+    <div class="a" style="--d:3;position:absolute;right:0;top:120px;width:340px"><a class="ph9 yl" href="https://www.youtube.com/watch?v=nCDmEafCPSk" target="_blank" rel="noopener" style="display:block;height:604px"><video src="vid/creapure.mp4" poster="vid/creapure.jpg" muted loop playsinline preload="none"></video></a><div class="cap">Our visit to Creapure® in Germany<b>Watch on YouTube ↗</b></div></div>
   </div>
 </section>
 
 <section class="sl" data-t="Ingredients">
   <div class="z" style="display:grid;grid-template-columns:780px 1fr;gap:80px">
     <div style="display:flex;flex-direction:column;justify-content:center">
-      <span class="lab a">Evidence-based ingredients</span>
-      <h2 class="a" style="--d:1;font-size:86px">Patented raw materials, <span class="g">not shortcuts.</span></h2>
-      <p class="a sm" style="--d:2;margin-top:28px">We study each ingredient first: synergies, doses, timing and contraindications.</p>
-      <div class="a" style="--d:3;display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px">
-        <a class="vid" href="https://youtu.be/T99jplHz3DM" target="_blank" rel="noopener"><img src="img/l/yt_lab.webp" alt=""><span style="font-size:19px"><i class="pl"></i>How we develop our products</span></a>
-        <a class="vid" href="https://www.youtube.com/watch?v=nCDmEafCPSk" target="_blank" rel="noopener"><img src="img/l/yt_creapure.webp" alt=""><span style="font-size:19px"><i class="pl"></i>Our visit to Creapure®</span></a>
-      </div>
+      <span class="lab a">Science-backed ingredients</span>
+      <h2 class="a" style="--d:1;font-size:86px">Patented raw materials, <span class="g">no shortcuts.</span></h2>
+      <p class="a sm" style="--d:2;margin-top:28px">First we study each ingredient: synergies, doses, timing and contraindications.</p>
     </div>
     <div id="ding" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-content:center;gap:12px"></div>
   </div>
@@ -867,19 +1004,20 @@ body.dk{overflow:hidden}
 <section class="sl" data-t="RC Deportivo">
   <div class="z" style="display:grid;grid-template-columns:800px 1fr;gap:70px">
     <div style="display:flex;flex-direction:column;justify-content:center">
-      <div class="a" style="display:flex;align-items:center;gap:22px;margin-bottom:26px"><img src="img/l/depor_crest.webp" alt="" style="width:84px;height:84px;object-fit:contain;background:#fff;border-radius:50%;padding:8px"><span class="lab" style="margin:0">On the pitch · 2026/27</span></div>
-      <h2 class="a" style="--d:1;font-size:88px">Official supplier of <span class="g">RC Deportivo.</span></h2>
+      <div class="a" style="display:flex;align-items:center;gap:22px;margin-bottom:26px"><img src="img/l/depor_crest.webp" alt="" style="width:84px;height:84px;object-fit:contain;background:#fff;border-radius:50%;padding:8px"><span class="lab" style="margin:0">Official sponsor and supplier · 2026/27</span></div>
+      <h2 class="a" style="--d:1;font-size:88px">RC Deportivo <span class="g">de La Coruña.</span></h2>
       <ul class="bul a" style="--d:2">
-        <li>Official sponsor and sports-nutrition supplier of the men's first team and Dépor ABANCA</li>
-        <li>Presence at the Estadio ABANCA-RIAZOR and on Dépor Live</li>
-        <li>VIP hospitality, product supply and nutrition guides for fans</li>
+        <li>Support for both first teams throughout the 2026/27 season</li>
+        <li>Sports nutrition products for the men’s first team and Dépor ABANCA</li>
+        <li>Supplements for training, matches and recovery</li>
+        <li>Nutrition guides for fans, for training at the gym and at home</li>
       </ul>
       <div class="btns a" style="--d:3;margin-top:34px"><a class="btn f" href="https://www.rcdeportivo.es/es/noticias/io-genix-se-une-al-depor-como-patrocinador-y-proveedor-oficial-durante-la-temporada-2026-27" target="_blank" rel="noopener">Club announcement</a></div>
     </div>
     <div class="a" style="--d:2;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px">
       <div class="ph" style="grid-row:span 2"><img src="img/l/depor_poster.webp" alt=""></div>
       <div class="ph"><img src="img/l/depor_kit.webp" alt=""></div>
-      <div class="ph"><img src="img/l/depor_field.webp" alt=""></div>
+      <div class="ph"><video src="vid/depor_riazor.mp4" poster="vid/depor_riazor.jpg" muted loop playsinline preload="none"></video></div>
     </div>
   </div>
 </section>
@@ -888,13 +1026,13 @@ body.dk{overflow:hidden}
   <div class="z" style="display:grid;grid-template-columns:1fr 760px;gap:70px">
     <div class="a" style="--d:2;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.15fr 1fr;gap:18px">
       <div class="ph" style="grid-column:span 2"><img src="img/l/eldense_sign.webp" alt=""></div>
-      <div class="ph"><img src="img/l/eldense_port.webp" alt=""></div>
-      <div class="ph"><img src="img/l/m_shaker_ball.webp" alt=""></div>
+      <div class="ph"><video src="vid/eldense_vest.mp4" poster="vid/eldense_vest.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="ph"><img src="img/l/eldense_alianza.webp" alt="" style="object-position:50% 100%"></div>
     </div>
     <div style="display:flex;flex-direction:column;justify-content:center">
       <div class="a" style="display:flex;align-items:center;gap:22px;margin-bottom:26px"><img src="img/l/eldense_crest.webp" alt="" style="width:84px;height:84px;object-fit:contain;background:#fff;border-radius:50%;padding:8px"><span class="lab" style="margin:0">Commercial partner · 2026/27</span></div>
       <h2 class="a" style="--d:1;font-size:88px">Fuelling <span class="g">CD Eldense.</span></h2>
-      <p class="a" style="--d:2;margin-top:28px">We supply our products to the first team, supporting players in preparation and recovery all season. Our first step into professional football.</p>
+      <p class="a" style="--d:2;margin-top:28px">We supply our products to the first team and support the players’ preparation and recovery all season long. Our first step into professional football.</p>
       <div class="btns a" style="--d:3;margin-top:14px"><a class="btn f" href="https://www.cdeldense.es/noticias/iogenix-se-suma-al-proyecto-del-cd-eldense-como-nuevo-socio-comercial" target="_blank" rel="noopener">Club announcement</a></div>
     </div>
   </div>
@@ -905,12 +1043,31 @@ body.dk{overflow:hidden}
   <div class="z">
     <div class="col" style="left:0;width:1000px">
       <span class="lab a">On the court</span>
-      <h2 class="a" style="--d:1">Padel, with a <span class="g">world no. 1.</span></h2>
-      <div class="a" style="--d:2;display:flex;align-items:center;gap:26px;margin-top:30px"><img src="img/l/hac_logo.webp" alt="" style="width:110px"><p style="margin:0">Our padel home is <b>HAC Sport Center</b> in Numancia de la Sagra (Toledo).</p></div>
-      <div class="a" style="--d:3;display:flex;gap:24px;align-items:center;margin-top:34px;background:rgba(0,0,0,.6);border:1px solid var(--line);border-radius:26px;padding:20px;width:880px"><img src="img/l/hac_horacio.webp" alt="" style="width:130px;height:164px;object-fit:cover;border-radius:16px"><div><b style="font:italic 700 36px var(--k)">Horacio Álvarez Clementi</b><p class="sm" style="margin:8px 0 0">Padel world no. 1 from 1988 to 1991 and head of the club's academy.</p></div></div>
+      <h2 class="a" style="--d:1">Padel, alongside a <span class="g">world no. 1.</span></h2>
+      <div class="a" style="--d:2;display:flex;align-items:center;gap:26px;margin-top:30px"><img src="img/l/hac_logo.webp" alt="" style="width:110px"><p style="margin:0">In padel, we play at home: <b>HAC Sport Center</b> in Numancia de la Sagra (Toledo).</p></div>
+      <div class="a" style="--d:3;display:flex;gap:24px;align-items:center;margin-top:34px;background:rgba(0,0,0,.6);border:1px solid var(--line);border-radius:26px;padding:20px;width:880px"><img src="img/l/hac_horacio.webp" alt="" style="width:130px;height:164px;object-fit:cover;border-radius:16px"><div><b style="font:italic 700 36px var(--k)">Horacio Álvarez Clementi</b><p class="sm" style="margin:8px 0 0">World no. 1 in padel from 1988 to 1991 and head of the club’s academy.</p></div></div>
       <div class="btns a" style="--d:4;margin-top:34px"><a class="btn f" href="https://www.youtube.com/watch?v=jrkFc2VjGB8" target="_blank" rel="noopener">Watch the class</a></div>
     </div>
     <div class="a" style="--d:2;position:absolute;right:0;top:0;width:410px"><div class="ph9" style="height:729px"><video src="vid/padel.mp4" poster="vid/padel.jpg" muted loop playsinline preload="none"></video></div><div class="cap">iO.GENIX at HAC Sport Center</div></div>
+  </div>
+</section>
+
+<section class="sl" data-t="HAC Pádel Academy">
+  <div class="z" style="display:grid;grid-template-columns:500px 1fr;gap:60px">
+    <div style="display:flex;flex-direction:column;justify-content:center">
+      <span class="lab a">HAC Pádel Academy</span>
+      <h2 class="a" style="--d:1;font-size:80px">The next generation grows <span class="g">with iO.GENIX.</span></h2>
+      <p class="a" style="--d:2;margin-top:28px">Young players and coaches at the academy wear iO.GENIX at every session, every tournament and every podium.</p>
+    </div>
+    <div style="display:grid;grid-template-rows:1fr 1fr 258px;gap:14px;min-height:0">
+      <div class="a" style="--d:2;grid-row:span 2;display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;min-height:0">
+        <div class="ph" style="grid-row:span 2"><img src="img/h/hac_team.webp" alt=""></div>
+        <div class="ph" style="grid-row:span 2"><img src="img/h/hac_directors.webp" alt=""></div>
+        <div class="ph"><img src="img/h/hac_nextgen.webp" alt=""></div>
+        <div class="ph"><img src="img/h/hac_kids.webp" alt=""></div>
+      </div>
+      <div class="a" style="--d:3;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;min-height:0"><div class="ph"><img src="img/h/hac_staff.webp" alt=""></div><div class="ph"><img src="img/h/fc_00.webp" alt=""></div><div class="ph"><img src="img/h/fc_04.webp" alt=""></div><div class="ph"><img src="img/h/fc_02.webp" alt=""></div><div class="ph"><img src="img/h/fc_05.webp" alt=""></div></div>
+    </div>
   </div>
 </section>
 
@@ -918,33 +1075,41 @@ body.dk{overflow:hidden}
   <div class="z">
     <div class="col" style="left:0;width:820px">
       <span class="lab a">Everyday athletes</span>
-      <h2 class="a" style="--d:1">Where people <span class="g">train,</span> we are.</h2>
-      <p class="a" style="--d:2;margin-top:30px">Present in France through Fitness Park, and since 2024 the first supplement brand in every Fitness Park gym in Spain.</p>
-      <ul class="bul a" style="--d:3"><li>Community events and anniversaries</li><li>Challenges with our athletes</li><li>Product right on the training floor</li></ul>
+      <h2 class="a" style="--d:1">Wherever people <span class="g">train,</span> we’re there.</h2>
+      <p class="a" style="--d:2;margin-top:30px">Since 2024 we have been the first supplement brand in every Fitness Park gym in Spain.</p><img class="a" src="img/l/fitnesspark_logo.svg" alt="Fitness Park" style="--d:3;display:block;width:300px;margin-top:34px">
+      <ul class="bul a" style="--d:3"><li>Events and anniversaries with the community</li><li>Challenges with our athletes</li><li>Product right on the gym floor</li></ul>
     </div>
     <div class="a" style="--d:2;position:absolute;left:900px;top:0;width:340px"><div class="ph9" style="height:604px"><video src="vid/fitpark.mp4" poster="vid/fitpark.jpg" muted loop playsinline preload="none"></video></div><div class="cap">Fitness Park Zaragoza, 5 years</div></div>
     <div class="a" style="--d:3;position:absolute;right:0;top:120px;width:340px"><div class="ph9" style="height:604px"><video src="vid/challenge.mp4" poster="vid/challenge.jpg" muted loop playsinline preload="none"></video></div><div class="cap">Valeria vs Mireia challenge</div></div>
   </div>
 </section>
 
+<section class="sl" data-t="Challenges and documentaries">
+  <div class="z">
+    <div class="col" style="left:0;width:640px">
+      <span class="lab a">Challenges and documentaries</span>
+      <h2 class="a" style="--d:1">We tell it <span class="g">for real.</span></h2>
+      <p class="a" style="--d:2;margin-top:30px">Challenges between our athletes, short documentaries and everyday life at the gym.</p>
+    </div>
+    <div class="a" style="--d:2;position:absolute;left:700px;top:0px;width:290px"><div class="ph9" style="height:516px"><video src="vid/reto_jm.mp4" poster="vid/reto_jm.jpg" muted loop playsinline preload="none"></video></div><div class="cap"><b style="color:#fff">Jesús vs Miguel</b><br>Pull-up challenge</div></div>
+    <div class="a" style="--d:3;position:absolute;left:1020px;top:90px;width:290px"><div class="ph9" style="height:516px"><video src="vid/doc_empezar.mp4" poster="vid/doc_empezar.jpg" muted loop playsinline preload="none"></video></div><div class="cap"><b style="color:#fff">Mario and Miguel</b><br>“This is just the beginning”</div></div>
+    <div class="a" style="--d:4;position:absolute;left:1340px;top:0px;width:290px"><div class="ph9" style="height:516px"><video src="vid/doc_training.mp4" poster="vid/doc_training.jpg" muted loop playsinline preload="none"></video></div><div class="cap"><b style="color:#fff">Jesús × Miguel</b><br>Training Day</div></div>
+  </div>
+</section>
+
 <section class="sl" data-t="Where to find us">
   <div class="z">
     <span class="lab a">Where to find us</span>
-    <h2 class="a" style="--d:1">From Yuncos <span class="g">to Europe.</span></h2>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px">
-      <div class="card a" style="--d:2"><h3>Spain</h3><p>Online shop with 24–48 h delivery, specialist stores, Fitness Park gyms and the Decathlon marketplace.</p></div>
-      <div class="card a" style="--d:3"><h3>France</h3><p>Specialist stores in Lescar, Castres, Montpellier and Oyonnax.</p></div>
-      <div class="card a" style="--d:4"><h3>Europe</h3><p>Points of sale in Greece, a distributor in Cyprus and delivery to 14 countries.</p></div>
-    </div>
-    <div class="a" id="dflags" style="--d:5;display:flex;flex-wrap:wrap;gap:12px;margin-top:40px"></div>
+    <h2 class="a" style="--d:1">From Toledo <span class="g">to Europe.</span></h2>
+    <div class="eum a" id="eumd" style="--d:2"></div>
   </div>
 </section>
 
 <section class="sl" data-t="Product universe">
   <div class="z" style="display:flex;flex-direction:column">
     <span class="lab a">Product universe</span>
-    <h2 class="a" style="--d:1">150+ products. <span class="g">One standard.</span></h2>
-    <div id="dcats" style="flex:1;min-height:0;margin-top:44px;display:grid;grid-template-columns:repeat(6,1fr);gap:20px"></div>
+    <h2 class="a" style="--d:1">150+ products.<br><span class="g">One standard.</span></h2>
+    <div id="dcats" style="flex:1;min-height:0;margin-top:40px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:22px 26px"></div>
   </div>
 </section>
 
@@ -953,8 +1118,8 @@ body.dk{overflow:hidden}
     <div class="col" style="left:0;width:1080px">
       <span class="lab a">Flavour lab</span>
       <h2 class="a" style="--d:1">Pioneers in <span class="g">flavour.</span></h2>
-      <p class="a" style="--d:2;margin-top:26px">Pioneers in protein and amino acid flavour development, from real Petazeta® popping candy in our creatine to childhood classics.</p>
-      <div class="a" id="dflav" style="--d:3;display:flex;flex-wrap:wrap;gap:12px;margin-top:10px"></div>
+      <p class="a" style="--d:2;margin-top:26px">Pioneers in protein and amino acid flavours: from real Petazeta® popping candy in our creatine to childhood classics.</p>
+      <div class="a fw fwd" id="dflav" style="--d:3"></div>
     </div>
     <div class="pf a" style="--d:2;left:1200px;top:40px;width:260px"><img src="img/c/cream.webp" alt=""></div>
     <div class="pf a" style="--d:3;left:1420px;top:140px;width:220px"><img src="img/c/cream2.webp" alt=""></div>
@@ -981,8 +1146,8 @@ body.dk{overflow:hidden}
   <div class="z" style="display:grid;grid-template-columns:520px 1fr;gap:60px">
     <div style="display:flex;flex-direction:column;justify-content:center">
       <span class="lab a">iO.GENIX World</span>
-      <h2 class="a" style="--d:1;font-size:84px">An open channel, <span class="g">100% free.</span></h2>
-      <p class="a sm" style="--d:2;margin-top:26px">Training, nutrition and the story behind every product, every week. Also on Facebook, X, Telegram and our podcast Tertulia del Fitness.</p>
+      <h2 class="a" style="--d:1;font-size:84px">Open content, <span class="g">100% free.</span></h2>
+      <p class="a sm" style="--d:2;margin-top:26px">Training, nutrition and everything behind each product, every week. Also on Facebook, X, Telegram and our podcast, Tertulia del Fitness.</p>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;align-content:center">
       <a class="bn a" style="--d:2" href="https://www.instagram.com/io.genix/" target="_blank" rel="noopener"><img src="img/l/world_ig.webp" alt=""><span><span><b>Instagram</b><small style="font-size:18px">@io.genix</small></span><i style="font-size:16px">↗</i></span></a>
@@ -996,39 +1161,23 @@ body.dk{overflow:hidden}
 <section class="sl" data-t="Fit Wear">
   <div class="z" style="display:grid;grid-template-columns:620px 1fr 400px;gap:40px">
     <div style="display:flex;flex-direction:column;justify-content:center">
-      <span class="lab a">Fit Wear and merchandising</span>
+      <span class="lab a">Fit Wear and merchandise</span>
       <h2 class="a" style="--d:1">Wear the <span class="g">brand.</span></h2>
-      <p class="a sm" style="--d:2;margin-top:26px">Black essentials with clean branding and an extensive merchandising range. Our World Cup 2026 shirt comes free with orders over €129.</p>
+      <p class="a sm" style="--d:2;margin-top:26px">Black basics with a clean design and a wide range of merchandise.</p>
     </div>
     <div class="a" style="--d:2;display:grid;grid-template-rows:1.25fr 1fr;gap:18px">
-      <div class="ph"><img src="img/l/m_team_black.webp" alt=""></div>
-      <div class="ph"><img src="img/l/m_hoodie.webp" alt="" style="object-position:50% 30%"></div>
+      <div class="ph"><img src="img/l/wear_black.webp" alt="" style="object-position:50% 20%"></div>
+      <div class="ph"><img src="img/l/wear_tee.webp" alt="" style="object-position:50% 20%"></div>
     </div>
-    <div class="a" style="--d:3;display:flex;flex-direction:column;justify-content:center"><div class="ph9" style="height:711px"><video src="vid/mundial.mp4" poster="vid/mundial.jpg" muted loop playsinline preload="none"></video></div><div class="cap">World Cup 2026 shirt</div></div>
+    <div class="a" style="--d:3;display:flex;flex-direction:column;justify-content:center"><div class="ph9" style="height:711px"><video src="vid/mundial.mp4" poster="vid/mundial.jpg" muted loop playsinline preload="none"></video></div><div class="cap">2026 World Cup shirt</div></div>
   </div>
 </section>
 
-<section class="sl" data-t="Customer experience">
-  <div class="z">
-    <div class="col" style="left:0;width:1180px">
-      <span class="lab a">Customer experience</span>
-      <h2 class="a" style="--d:1">Easy to buy, <span class="g">easy to love.</span></h2>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px">
-        <div class="card a" style="--d:2"><h3>24–48 h</h3><p>Delivery on mainland Spain, with our own logistics.</p></div>
-        <div class="card a" style="--d:3"><h3>€49</h3><p>Free shipping from €49 on mainland Spain and the Balearics.</p></div>
-        <div class="card a" style="--d:4"><h3>Points</h3><p>1 point = €0.10 off the next order.</p></div>
-        <div class="card a" style="--d:5"><h3>1:1</h3><p>Personal advice by WhatsApp and email.</p></div>
-      </div>
-    </div>
-    <div class="pf a" style="--d:2;left:1330px;top:60px;width:250px"><img src="img/c/rings.webp" alt=""></div>
-    <div class="pf a" style="--d:3;left:1380px;top:400px;width:240px"><img src="img/c/brownie1.webp" alt=""></div>
-  </div>
-</section>
 
-<section class="sl" data-t="Why partner">
+<section class="sl" data-t="Why partner with us">
   <div class="z">
     <div class="col" style="left:0;width:1200px">
-      <span class="lab a">For clubs, gyms and retailers</span>
+      <span class="lab a">For clubs, gyms and shops</span>
       <h2 class="a" style="--d:1">Why partner with <span class="g">iO.GENIX.</span></h2>
       <div id="dwhy" style="display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;margin-top:46px"></div>
     </div>
@@ -1038,10 +1187,10 @@ body.dk{overflow:hidden}
 </section>
 
 <section class="sl" data-t="Contact">
-  <div class="bg"><video src="vid/hero.mp4" poster="vid/hero.jpg" muted loop playsinline preload="none"></video></div><div class="shb"></div>
+  <div class="bg"><video src="vid/outro_v2.mp4" poster="vid/outro_v2.jpg" muted loop playsinline preload="none"></video></div><div class="shb"></div>
   <div class="z" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
     <img class="a" src="img/logo_gold.webp" alt="iO.GENIX" style="width:320px;margin-bottom:50px">
-    <h2 class="a" style="--d:1;font-size:120px;max-width:1400px">Success is when preparation and opportunity <span class="g">meet.</span></h2>
+    <h2 class="a" style="--d:1;font-size:120px;max-width:1400px">Success comes when preparation meets <span class="g">opportunity.</span></h2>
     <div class="a" style="--d:2;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px;width:100%;text-align:left">
       <div class="card" style="padding:24px"><p style="color:var(--gold);font-size:18px;margin:0 0 6px">Shop</p><p style="font-size:22px;margin:0">tienda.iogenixnutrition.com</p></div>
       <div class="card" style="padding:24px"><p style="color:var(--gold);font-size:18px;margin:0 0 6px">Email</p><p style="font-size:22px;margin:0">info@iogenixnutrition.com</p></div>
@@ -1056,9 +1205,11 @@ body.dk{overflow:hidden}
 </div>
 </div>
 
-<dialog id="pm" aria-label="Product sheet"><div class="md" id="pmc"></div></dialog>
+<dialog id="pm" aria-label="Product details"><div class="md" id="pmc"></div></dialog>
 <dialog id="lb" aria-label="Image"><div class="lbw"><button class="x" data-close aria-label="Close">×</button><img alt=""></div></dialog>
 
+<script src="js/eu3.js"></script>
+<script src="js/eum.js"></script>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -1069,64 +1220,64 @@ const INFO=new Set('amino10 glutabcaa beauty brownie caseincream flapjack oatmea
 const CATS={protein:'Protein',creatine:'Creatine',perf:'Performance',hydra:'Hydration and intra',health:'Health',food:'Fit food'};
 /* key, name, category, line, text, url, new */
 const P=[
-['isolate','Isolate Professional','protein','Professional Series','Whey protein isolate: high protein per serving, low in fat and sugar, fast to digest after training.','nutricion-deportiva/258-isolate-professional-2-kg.html'],
-['whey80','Whey 80 Professional','protein','Professional Series','Our everyday whey protein, in a long list of flavours. On the table at the CD Eldense signing.','proteinas/657-whey-80-professional-2-kg.html'],
-['wheynova','Whey Nova Matrix','protein','Professional Series','A new protein matrix in a premium black pack.','inicio/9264-whey-nova-matrix-.html',1],
-['milkiso','Milk Protein Isolate 100%','protein','Professional Series','Milk protein isolate: casein and whey together, as they occur in milk.','inicio/9265-milk-protein-isolate-100.html',1],
-['isoclear','Iso Zero Clear','protein','Professional Series','Clear whey isolate with a light, juice-like texture.','proteinas/9025-iso-zero-clear-900g.html'],
-['isoluxe','Isoluxe CFM','protein','Luxury','Premium cross-flow micro-filtered whey isolate from our Luxury line.',null],
-['sublime','Whey Sublime','protein','MVP Series','Whey protein with dessert-inspired flavours and a creamy texture.','proteinas/8960-whey-sublime-15kg.html'],
-['isowhey','Iso.Whey Sublime','protein','MVP Series','Isolate and whey blend with the Sublime flavours.','proteinas/8959-isowhey-sublime-15kg.html'],
+['isolate','Isolate Professional','protein','Professional Series','Whey protein isolate: plenty of protein per serving, low in fat and sugar, and fast to digest after training.','nutricion-deportiva/258-isolate-professional-2-kg.html'],
+['whey80','Whey 80 Professional','protein','Professional Series','Our everyday whey protein, in a long list of flavours. It was on the table at the CD Eldense signing.','proteinas/657-whey-80-professional-2-kg.html'],
+['wheynova','Whey Nova Matrix','protein','Professional Series','A new protein matrix in a premium black tub.','inicio/9264-whey-nova-matrix-.html',1],
+['milkiso','Milk Protein Isolate 100%','protein','Professional Series','Milk protein isolate: casein and whey together, just as in milk itself.','inicio/9265-milk-protein-isolate-100.html',1],
+['isoclear','Iso Zero Clear','protein','Professional Series','Clear whey isolate, light and refreshing like a juice.','proteinas/9025-iso-zero-clear-900g.html'],
+['isoluxe','Isoluxe CFM','protein','Luxury','Premium cross-flow microfiltered whey isolate from our Luxury line.',null],
+['sublime','Whey Sublime','protein','MVP Series','Whey protein with dessert flavours and a creamy texture.','proteinas/8960-whey-sublime-15kg.html'],
+['isowhey','Iso.Whey Sublime','protein','MVP Series','A blend of whey isolate and concentrate in the Sublime flavours.','proteinas/8959-isowhey-sublime-15kg.html'],
 ['casein','Casein Professional','protein','Professional Series','Slow-release micellar casein.',null],
-['egg','100% Egg Protein','protein','Professional Series','Dairy-free protein from egg white.','proteinas/9057-egg-protein.html'],
-['vegan','Vegan Protein','protein','Vegan','100% plant protein.',null],
-['proteinmass','Protein Mass','protein','Professional Series','Gainer with protein and carbohydrates for high energy needs.',null],
-['crealuxe','Crealuxe','creatine','Luxury','Creatine monohydrate made with Creapure®, produced in Germany by Alzchem.','inicio/9132-crealuxe-500g.html'],
+['egg','100% Egg Protein','protein','Professional Series','Dairy-free egg white protein.','proteinas/9057-egg-protein.html'],
+['vegan','Vegan Protein','protein','Vegan','100% plant-based protein.',null],
+['proteinmass','Protein Mass','protein','Professional Series','Mass gainer with protein and carbs for high energy needs.',null],
+['crealuxe','Crealuxe','creatine','Luxury','Creapure® creatine monohydrate, made in Germany by Alzchem.','inicio/9132-crealuxe-500g.html'],
 ['chews','Crealuxe Chews','creatine','Luxury','Chewable Creapure® creatine tablets: your daily creatine, anywhere.','inicio/9242-crealuxe-chews-masticable-60-comprimidos.html',1],
 ['clonapure','Creatine CP Clonapure','creatine','Professional Series','Creatine formula with Clonapure®.','creatinas/9251-creatine-cp-clonapure.html',1],
 ['creatine','Creatine Micronized','creatine','Professional Series','Micronised creatine monohydrate.','creatinas/9023-creatine-micronized-300g.html'],
-['prework','Prework Zero','perf','Professional Series','Pre-workout for energy and focus, sugar free.','nutricion-deportiva/2864-prework-zero.html'],
+['prework','Prework Zero','perf','Professional Series','Sugar-free pre-workout for energy and focus.','nutricion-deportiva/2864-prework-zero.html'],
 ['nostim','Prework No Stim','perf','Professional Series','Stimulant-free pre-workout.','pre-entrenos/8125-prework-no-stim.html'],
 ['amino10','Amino10','perf','Professional Series','Essential amino acid formula.','aminoacidos/9203-amino10.html',1],
 ['glutabcaa','Gluta + BCAA Zero','perf','Professional Series','Glutamine and branched-chain amino acids.',null],
 ['map','M.A.P','perf','Luxury','Amino acid formula from our Luxury line.',null],
 ['testoluxe','Testoluxe','perf','Luxury','A formula from our Luxury line.',null],
 ['thermoluxe','Thermoluxe','perf','Luxury','Thermogenic formula from our Luxury line.',null],
-['hydra','Hydra Train','hydra','Professional Series','Electrolyte drink for hydration in training and matches.','hidratacion/9144-hydra-train.html'],
-['intrawork','Intra Work Plasma','hydra','Work Out Elite','Intra-workout fuel for long, hard sessions.','intra-entrenos/9154-intra-work-plasma.html'],
+['hydra','Hydra Train','hydra','Professional Series','Electrolyte drink to keep you hydrated in training and matches.','hidratacion/9144-hydra-train.html'],
+['intrawork','Intra Work Plasma','hydra','Work Out Elite','Intra-workout energy for long, hard sessions.','intra-entrenos/9154-intra-work-plasma.html'],
 ['intratrain','Intra Train Legacy','hydra','Work Out Elite','Intra-workout formula for sustained energy.','intra-entrenos/9153-intra-train-legacy.html'],
 ['nasal','Oxigenum Nasal Strips','hydra','Oxigenum','Nasal strips for training.','inicio/9221-nasal-strips-oxigenum-.html',1],
 ['mag3','MAG-3 Triple Magnesium','health','Healthy Series','Three forms of magnesium in one formula.','inicio/9241-mag-3-triple-magnesium-250g.html',1],
 ['omega3','Super Omega 3','health','Healthy Series','Omega-3 fatty acids from fish oil.','web/6260-super-omega-3.html'],
-['multivit','Multivit','health','Healthy Series','Multivitamin and mineral formula.',null],
+['multivit','Multivit','health','Healthy Series','Vitamin and mineral formula.',null],
 ['ksm66','KSM-66® Ashwagandha','health','Healthy Series','Ashwagandha root extract with the KSM-66® patent.',null],
 ['shilajit','Shilajit','health','Healthy Series','Purified shilajit, one of our latest health launches.',null,1],
-['nad','NAD+','health','Healthy Series','NAD+ formula, a new addition to the range.',null,1],
+['nad','NAD+','health','Healthy Series','NAD+ formula, new to the range.',null,1],
 ['beauty','Beauty Collagen','health','Healthy Series','Collagen formula for skin, hair and nails.','nutricion-deportiva/9178-pack-beauty-collagen.html'],
 ['collagenf','Collagen','health','Healthy Series','Collagen formula.',null],
-['greenplus','Green Plus','health','Healthy Series','Greens and superfoods blend.',null],
+['greenplus','Green Plus','health','Healthy Series','A blend of green vegetables and superfoods.',null],
 ['tender','Protein Tender Bar','food','Delicious','Soft protein bar with a tender texture.','inicio/9151-protein-tender-bar.html',1],
-['cream','Protein Cream','food','Delicious','Spreadable protein creams like Choco Amazónico and Cookies Dream.','delicious/9100-protein-cream.html'],
-['sauce','Gourmet Selection Sauces','food','Delicious','Sauces for everyday fit meals.','salsas-y-siropes/9257-salsa-gourmet-selection.html',1],
+['cream','Protein Cream','food','Delicious','Spreadable protein creams, such as Choco Amazónico and Cookies Dream.','delicious/9100-protein-cream.html'],
+['sauce','Gourmet Selection Sauces','food','Delicious','Sauces for your everyday fit meals.','salsas-y-siropes/9257-salsa-gourmet-selection.html',1],
 ['syrup','Gourmet Selection Syrups','food','Delicious','Syrups for breakfasts and desserts.','salsas-y-siropes/9258-sirope-gourmet-selection.html',1],
 ['rings','Protein Rings','food','Delicious','Protein cereal rings for breakfast.','inicio/9213-cereales-protein-rings.html',1],
-['ricecream','Rice Cream','food','Delicious','Flavoured cream of rice.','nutricion-deportiva/4942-crema-de-arroz.html'],
+['ricecream','Cream of Rice','food','Delicious','Flavoured cream of rice.','nutricion-deportiva/4942-crema-de-arroz.html'],
 ['oatmeal','Oat Meal','food','Delicious','Flavoured oat flour for pancakes, porridge and baking.',null],
 ['brownie','Protein Brownie','food','Delicious','High-protein brownie.','delicious/9233-protein-brownie.html'],
-['flapjack','Flapjack','food','Delicious','Oat flapjack for energy on the go.',null],
+['flapjack','Flapjack','food','Delicious','Oat flapjack for energy at any time of day.',null],
 ['coffee','Shaped Coffee','food','Delicious','Coffee from our Delicious range.',null],
 ];
 const pURL=p=>p[5]?SHOP+p[5]:srch(p[1]);
-const V=[['Quality','Every batch is made under GMP standards and controlled from raw material to finished product.'],['Specialisation','Sports nutrition and healthy food is all we do, and we do it in depth.'],['Innovation','New formats, formulas and flavours, listening to what our customers need.'],['Scientific rigour','Ingredients, doses and synergies backed by scientific evidence.'],['Transparency','Clear labels, clear doses, clear origins.'],['Close to the customer','Personal advice, community and a team that answers.'],['Adaptability','For every athlete, every goal and every lifestyle, with allergies and intolerances in mind.'],['Consumer experience','From the first click to the last scoop, everything has to feel premium.']];
-const S=[['Research','R&D lab','We study what science says about each ingredient: synergies, doses, timing and contraindications.'],['Formulate','Product design','Our applied research laboratory designs each formula to comply with current European regulations, with common allergies and intolerances in mind.'],['Produce','Own factory','Blending, filling and labelling in our own GMP-certified plant in Yuncos (Toledo).'],['Deliver','Own logistics','Our own warehouse ships to customers in 24–48 h in Spain and to partners across Europe.']];
+const V=[['Quality','Every batch is made under GMP standards and checked from raw material to finished product.'],['Specialisation','Sports nutrition and healthy food is all we do, and we do it in depth.'],['Innovation','New formats, formulas and flavours, built on what our customers need.'],['Scientific rigour','Ingredients, doses and synergies backed by scientific evidence.'],['Transparency','Clear labels, clear doses, clear origins.'],['Close to you','Personal advice, a real community and a team that answers.'],['Adaptability','For every athlete, every goal and every lifestyle, with allergies and intolerances in mind.'],['Consumer experience','From the first click to the last scoop, everything has to live up to it.']];
+const S=[['Research','R&D lab','We study what science says about each ingredient: synergies, doses, timing and contraindications.'],['Formulate','Product design','Our applied research lab designs each formula to meet current European regulations, with the most common allergies and intolerances in mind.'],['Produce','Own factory','Blending, packing and labelling at our GMP-certified plant in Yuncos (Toledo).'],['Deliver','Own logistics','Our warehouse ships to customers in 24–48 h in Spain and to partners across Europe.']];
 const I1=[['creapure','Creapure®'],['carnipure','Carnipure®'],['lacprodan','Lacprodan®'],['promiko','Promiko®'],['optipep','Optipep®'],['kyowa','Kyowa Quality®'],['clusterdextrin','Cluster Dextrin™'],['palatinose','Palatinose™'],['ksm66','KSM-66®'],['velox','Velox™'],['astragin','AstraGin®'],['digezyme','DigeZyme®'],['bioperine','BioPerine®'],['fortigel','Fortigel®'],['verisol','Verisol®'],['vinitrox','Vinitrox™'],['testofen','Testofen®'],['carnosyn','CarnoSyn®'],['lactospore','LactoSpore®']];
-const I2=[['krealkalyn','Kre-Alkalyn®'],['vitacherry','VitaCherry® Sport'],['isolac','Isolac®'],['pronativ','Pronativ®'],['volactive','Volactive®'],['coffeine','Coffeine®'],['enostim','enoSTIM™'],['glyceromax','GlyceroMax®'],['sinetrol','Sinetrol®'],['primavie','PrimaVie®'],['supercitrimax','Super CitriMax®'],['vitaberry','VitaBerry®'],['vitaveggie','VitaVeggie®'],['lactomin','Lactomin®'],['cactinea','Cactinea™'],['fabenol','Fabenol®'],['sweetleaf','SweetLeaf®'],['s7','S7™'],['friendofthesea','Friend of the Sea']];
-const F=[['Candy Crackle','#ff6fb5','Crealuxe with real Petazeta® popping candy.'],['Cola Crackle','#7a3b1f','Crealuxe with real Petazeta®, cola flavour.','#fff'],['Petit Yogurt','#ffd0e1','The taste of childhood, now in a shaker.'],['Pistachio Gelato','#b8d98a','Creamy and nutty, like an Italian ice cream.'],['Energy Drink','#3fd0ff','Creatine with the taste of an energy drink.'],['Watermelon','#ff5a6a','Fresh and juicy, for your training drinks.'],['Greek Yogurt Blueberries','#a7a6ff','Creamy yogurt with blueberries.'],['Mango Loco','#ffb22e','A tropical favourite.'],['Ice Tea Peach','#ffb38a','Light and refreshing.'],['White Choco Rings','#f4ecd8','A favourite in Isolate and Whey 80.'],['Bombón Rocher','#9b6a3d','Oats with a chocolate praline twist.','#fff'],['Croissant','#f0c36a','Oat flour that tastes like the bakery.'],['Black Cookies','#2b2b2b','Dark cocoa cookies.','#fff'],['Speculoos','#c98b4a','Caramelised biscuit flavour.'],['Marie Cookies','#e8c98f','The classic breakfast biscuit.'],['Choco Amazónico','#5c3a22','Our chocolate Protein Cream.','#fff'],['Cookies Dream','#e3b46a','Protein Cream with cookie pieces.']];
-const T=[['Cristian Toro','Olympic canoe champion','torocarballo'],['Franco Tenaglia','BKFC bare-knuckle champion','fran_tenaglia'],['Roberto del Amo','Podcast host','robertodelamo'],['Nabil Antxía','Coach and podcast host',null],['Pablo Llopis','Team iO.GENIX','pablo_llopis9'],['Sergio Estepa','Team iO.GENIX','sergioestepa_'],['Alicia Romero','Team iO.GENIX','aliiciaromeroo'],['Patricia Álamo','Team iO.GENIX','patriciaalamo_fitness'],['Denis Rose','Team iO.GENIX','denisrosee'],['Madelman','Team iO.GENIX','madelman_']];
+const I2=[['krealkalyn','Kre-Alkalyn®'],['vitacherry','VitaCherry® Sport'],['isolac','Isolac®'],['pronativ','Pronativ®'],['volactive','Volactive®'],['coffeine','Coffeine®'],['enostim','enoSTIM™'],['glyceromax','GlyceroMax®'],['sinetrol','Sinetrol®'],['primavie','PrimaVie®'],['supercitrimax','Super CitriMax®'],['vitaberry','VitaBerry®'],['vitaveggie','VitaVeggie®'],['lactomin','Lactomin®'],['cactinea','Cactinea™'],['fabenol','Fabenol®'],['sweetleaf','SweetLeaf®'],['s7','S7™'],['friendofthesea','Friend of the Sea®']];
+const F=[['Candy Crackle','#ff6fb5','Crealuxe with real Petazeta® popping candy.'],['Cola Crackle','#7a3b1f','Crealuxe with real Petazeta®, cola flavour.','#fff'],['Petit Yogurt','#ffd0e1','The taste of childhood, now in a shaker.'],['Pistachio Gelato','#b8d98a','All the flavour of pistachio, creamy like Italian gelato.'],['Crema Rica Cookies','#d9b07a','Cream and biscuit in your Whey 80 Professional.'],['Energy Drink','#3fd0ff','Creatine with an energy drink flavour.'],['Watermelon','#ff5a6a','Fresh and juicy, to keep you hydrated while you train.'],['Greek Yogurt Blueberry','#a7a6ff','Creamy yogurt with blueberries.'],['Mango Loco','#ffb22e','A tropical favourite.'],['Peach Ice Tea','#ffb38a','Light and refreshing.'],['White Choco Rings','#f4ecd8','A favourite in Isolate and Whey 80.'],['Bombón Rocher','#9b6a3d','Oats with a touch of chocolate praline.','#fff'],['Croissant','#f0c36a','Oat flour that tastes like a freshly baked croissant.'],['Black Cookies','#2b2b2b','Dark cocoa cookies.','#fff'],['Speculoos','#c98b4a','Caramelised biscuit flavour.'],['Marie Biscuit','#e8c98f','The classic breakfast biscuit.'],['Choco Amazónico','#5c3a22','Our chocolate Protein Cream.','#fff'],['Cookies Dream','#e3b46a','Protein Cream with cookie pieces.']];
+const T=[['Cristian Toro','Olympic canoe champion','torocarballo'],['Roberto del Amo','Podcast host','robertodelamo'],['Nabil Antxía','Coach and podcast host','nabil_antxia'],['Pablo Llopis','Team iO.GENIX','pablo_llopis9'],['Sergio Estepa','Team iO.GENIX','sergioestepa_'],['Alicia Romero','Team iO.GENIX','aliiciaromeroo'],['Patricia Álamo','Team iO.GENIX','patriciaalamo_fitness'],['Denis Rose','Team iO.GENIX','denisrosee']];
 const ATH=SHOP+'content/15-atletas-iogenix';
-const B=[['blog3','Omega 3: benefits and where to find it','omega-3-beneficios-y-donde-encontrarlo'],['blog4','Metabolism and fat loss','metabolismo-y-su-relacion-con-la-perdida-de-g'],['blog5','A balanced vegan diet','dieta-vegana-equilibrada-descubre-los-mejores'],['blog7','Pre-workouts: all you need to know','pre-entrenos-todo-lo-que-necesitas-saber']];
-const WHY=[['We make it ourselves','Own GMP-certified factory and R&D lab.'],['A catalogue for every athlete','150+ products and constant launches.'],['Proven in professional sport','RC Deportivo, CD Eldense and HAC Sport Center.'],['Marketing that moves product','In-house photo, video and social content.'],['Own logistics','24–48 h in Spain, shipping to 14 countries.'],['Pioneers in flavour','Flavours people come back for.']];
-const COUNTRIES='Spain France Belgium Luxembourg Germany Netherlands Italy Austria Croatia Slovenia Czechia Hungary Poland Ireland'.split(' ');
+const B=[['blog3','Omega 3: benefits and where to find it','omega-3-beneficios-y-donde-encontrarlo'],['blog4','Metabolism and fat loss','metabolismo-y-su-relacion-con-la-perdida-de-g'],['blog5','A balanced vegan diet','dieta-vegana-equilibrada-descubre-los-mejores'],['blog7','Pre-workouts: everything you need to know','pre-entrenos-todo-lo-que-necesitas-saber']];
+const WHY=[['We make it ourselves','Our own GMP-certified factory and R&D lab.'],['A catalogue for every athlete','150+ products and constant launches.'],['Proven in professional sport','RC Deportivo, CD Eldense and HAC Sport Center.'],['Marketing that sells','In-house photography, video and social media.'],['Own logistics','24–48 h in Spain, shipping to 14 countries.'],['Pioneers in flavour','Flavours people come back for.']];
+const COUNTRIES=['Spain','France','Belgium','Luxembourg','Germany','Netherlands','Italy','Austria','Croatia','Slovenia','Czechia','Hungary','Poland','Ireland'];
 
 /* ---------- web: values, steps, marquee, strips ---------- */
 const vb=$('#vals');vb.innerHTML=V.map((v,i)=>`<button aria-pressed="${i?'false':'true'}" data-v="${i}">${v[0]}</button>`).join('');
@@ -1140,17 +1291,223 @@ $$('.strips').forEach(s=>{s.innerHTML=s.dataset.s.split(',').map(k=>`<div><img s
 
 /* ---------- catalogue ---------- */
 const cnt=k=>P.filter(p=>k==='all'||(k==='new'?p[6]:p[2]===k)).length;
-const FT=new Set();Object.keys(CATS).forEach(c=>P.map((p,i)=>[p,i]).filter(([p])=>p[2]===c).slice(0,2).forEach(([,i])=>FT.add(i)));let full=false;
+const PM={isolate:'v',whey80:'v',wheynova:'v',isoluxe:'v',chews:'v',milkiso:'v',crealuxe:'v',brownie:'v',intrawork:'v',casein:'v',proteinmass:'v',isowhey:'v',tender:'v',beauty:'v',flapjack:'v',map:'v',ksm66:'v',hydra:'v',nasal:'v',sauce:'v'};const FT=new Set(P.map((p,i)=>PM[p[0]]?i:-1).filter(i=>i>-1));let full=false;
+const pmed=k=>PM[k]==='v'?`<span class="pm"><video src="vid/p/${k}.mp4" poster="vid/p/${k}.jpg" muted loop playsinline preload="none"></video></span>`:`<span class="pm"><img src="img/lp/${k}.webp" alt="" loading="lazy"></span>`;
 $('#fil').innerHTML=[['all','All'],['new','New'],...Object.entries(CATS)].map(([k,n],i)=>`<button data-k="${k}" aria-pressed="${i?'false':'true'}">${n}<i>${cnt(k)}</i></button>`).join('');
-$('#grid').innerHTML=P.map((p,i)=>`<button class="pc${FT.has(i)?' ft':''}" data-p="${i}" data-c="${p[2]}"${p[6]?' data-n="1"':''}>${p[6]?'<span class="nw">New</span>':''}<img src="img/c/${p[0]}.webp" alt="" loading="lazy"><b>${esc(p[1])}</b><small>${CATS[p[2]]}</small></button>`).join('');
+$('#grid').innerHTML=P.map((p,i)=>`<button class="pc${FT.has(i)?' ft lf':''}" data-p="${i}" data-c="${p[2]}"${p[6]?' data-n="1"':''}>${FT.has(i)?pmed(p[0]):`<img src="img/c/${p[0]}.webp" alt="" loading="lazy">`}<b>${esc(p[1])}</b><small>${CATS[p[2]]}</small></button>`).join('');
 $('#fil').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#fil button').forEach(x=>x.setAttribute('aria-pressed',x===b));const k=b.dataset.k;$$('.pc').forEach(c=>c.classList.toggle('hide',k==='new'?!c.dataset.n:(k!=='all'&&c.dataset.c!==k)));$('#grid').classList.toggle('cut',k==='all'&&!full);$('#more').parentNode.hidden=k!=='all'||full});
 $('#more').onclick=()=>{full=true;$('#grid').classList.remove('cut');$('#more').parentNode.hidden=true};
 const pm=$('#pm'),pmc=$('#pmc');
-const openP=i=>{const p=P[i];pmc.innerHTML=`<button class="x" data-close aria-label="Close">×</button><div class="pic"><img src="img/c/${p[0]}.webp" alt="${esc(p[1])}"></div><div class="tx"><span class="tag">${p[6]?'New · ':''}${esc(p[3])}</span><h3>${esc(p[1])}</h3><p class="lead">${esc(p[4])}</p><p class="mute">Category: ${CATS[p[2]]}</p><div class="btns" style="margin-top:20px"><a class="btn f" href="${pURL(p)}" target="_blank" rel="noopener">View in the shop</a></div>${INFO.has(p[0])?`<div class="info"><img src="img/i/${p[0]}.webp" alt="Full product infographic for ${esc(p[1])}" loading="lazy"></div><span class="hint">Scroll the product sheet</span>`:''}</div>`;pm.showModal()};
+const openP=i=>{const p=P[i];pmc.innerHTML=`<button class="x" data-close aria-label="Close">×</button><div class="pic"><img src="img/c/${p[0]}.webp" alt="${esc(p[1])}"></div><div class="tx"><span class="tag">${esc(p[3])}</span><h3>${esc(p[1])}</h3><p class="lead">${esc(p[4])}</p><p class="mute">Category: ${CATS[p[2]]}</p><div class="btns" style="margin-top:20px"><a class="btn f" href="${pURL(p)}" target="_blank" rel="noopener">View in the shop</a></div>${INFO.has(p[0])?`<div class="info"><img src="img/i/${p[0]}.webp" alt="Full infographic for ${esc(p[1])}" loading="lazy"></div><span class="hint">Scroll to see the full details</span>`:''}</div>`;pm.showModal()};
 document.addEventListener('click',e=>{const c=e.target.closest('[data-p]');if(c){openP(+c.dataset.p);return}if(e.target.closest('[data-close]')){e.target.closest('dialog').close();return}if(e.target.tagName==='DIALOG')e.target.close()});
 const NEWS=P.map((p,i)=>[p,i]).filter(([p])=>p[6]);
-$('#fw').innerHTML=F.map((f,i)=>`<button style="--c:${f[1]};--t:${f[3]||'#111'}" data-f="${i}">${f[0]}</button>`).join('');
-$('#fw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)$('#ftxt').textContent=F[b.dataset.f][0]+': '+F[b.dataset.f][2]});
+/* ---------- flavour effects: canvas physics ---------- */
+const FK=[
+ ['candy',{crackle:['#ff4f9e','#ff9cc8','#ffe1ee','#8fe6ff','#c79bff']}],
+ ['cola',{crackle:['#4a210c','#8a4a1e','#c9873f','#f0c27a'],bubbles:'#e8b77a'}],
+ ['petit',{liquid:'#ffb8cc',cream:1,chunks:'petit'}],
+ ['pist',{drip:'#9fc65c'}],
+ ['crema',{crumbs:'crema'}],
+ ['energy',{zap:['#fff36b','#8fe8ff'],bubbles:'#fff3a0',photo:1}],
+ ['sandia',{liquid:'#e3182f',seeds:1,chunks:'sandia'}],
+ ['greek',{liquid:'#f7f4ee',cream:1,berries:1}],
+ ['mango',{liquid:'#ffa20f',chunks:'mango'}],
+ ['icetea',{liquid:'#d27a22',tr:.8,chunks:'icetea'}],
+ ['rings',{rings:1,photo:1}],
+ ['rocher',{drip:'#5b3219',crumbs:'rocher'}],
+ ['croissant',{crumbs:'croissant'}],
+ ['black',{crumbs:'black',dust:'#3a2a22'}],
+ ['spec',{crumbs:'spec'}],
+ ['maria',{crumbs:'maria'}],
+ ['amaz',{drip:'#3b2012'}],
+ ['dream',{crumbs:'dream'}]];
+const FX=(()=>{
+ const cv=document.createElement('canvas');cv.id='fx';cv.setAttribute('aria-hidden','true');document.body.append(cv);
+ const g=cv.getContext('2d');let W=1,H=1,DP=1;
+ const fit=()=>{DP=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=W*DP|0;cv.height=H*DP|0};fit();addEventListener('resize',fit);
+ const R=(a,b)=>a+Math.random()*(b-a),P=a=>a[Math.random()*a.length|0],TAU=Math.PI*2;
+ const hex=c=>{const n=parseInt(c.slice(1),16);return[n>>16&255,n>>8&255,n&255]};
+ const mk=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(1,Math.ceil(w));c.height=Math.max(1,Math.ceil(h));return c};
+ let items=[],raf=0,last=0;
+ const add=o=>{items.push(o);items.sort((a,b)=>a.layer-b.layer);if(!raf){last=performance.now();raf=requestAnimationFrame(loop)}return o};
+ function loop(t){const dt=Math.min(.033,(t-last)/1000||.016);last=t;g.setTransform(DP,0,0,DP,0,0);g.clearRect(0,0,W,H);
+  items=items.filter(o=>o.step(dt)!==false);for(const o of items){g.save();o.draw(g);g.restore()}
+  raf=items.length?requestAnimationFrame(loop):0;if(!raf)g.clearRect(0,0,W,H)}
+
+ /* ---- liquid: metaballs on a low-res field, lit like a glossy fluid ---- */
+ function Liquid(col,o={}){
+  const S=W*H>1.2e6?.4:.5,w=Math.ceil(W*S)+2,h=Math.ceil(H*S)+2,oc=mk(w,h),og=oc.getContext('2d'),img=og.createImageData(w,h),D8=img.data,F=new Float32Array(w*h);
+  const [cr,cg,cb]=hex(col),tr=o.tr||.97,cream=!!o.cream,ps=[];
+  this.layer=0;this.age=0;this.life=o.life||3.4;this.liq=1;
+  this.p=(x,y,r,vx,vy,q={})=>{const d={x,y,r,vx:vx||0,vy:vy||0,drag:7,stop:22,st:0,run:0,...q};ps.push(d);return d};
+  this.end=()=>{this.life=Math.min(this.life,this.age)};
+  this.step=dt=>{this.age+=dt;
+   for(let n=0;n<ps.length;n++){const q=ps[n];if(q.fix)continue;
+    if(q.gr!==undefined){q.r=Math.min(q.gr,q.r+q.gr*dt*6)}
+    if(q.delay>0){q.delay-=dt;continue}
+    if(!q.st){const k=Math.exp(-q.drag*dt);q.vx*=k;q.vy*=k;q.x+=q.vx*dt;q.y+=q.vy*dt;
+     if(q.vx*q.vx+q.vy*q.vy<q.stop*q.stop){q.st=1;q.vx=q.vy=0;if(q.r>(o.runR||9)&&Math.random()<(o.runP||.55))q.run=R(.35,1);q.wob=R(0,TAU)}}
+    else if(q.run){q.vy=Math.min(q.vy+(cream?160:300)*dt*q.run,(cream?20:34)+q.r*(cream?3:5.5)*q.run);q.y+=q.vy*dt;q.x+=Math.sin(q.y*.035+q.wob)*.35;
+     q.td=(q.td||0)+q.vy*dt;if(q.td>q.r*.45){q.td=0;ps.push({x:q.x,y:q.y-q.r*.35,r:q.r*.6,fix:1});q.r*=(o.decay||.978);if(q.r<(o.minR||3.2)||q.y>H+40)q.run=0}}
+   }
+   return this.age<this.life+.9};
+  this.draw=g=>{
+   F.fill(0);let x0=w,y0=h,x1=0,y1=0;
+   for(const q of ps){if(q.delay>0)continue;const cx=q.x*S+1,cy=q.y*S+1,rr=q.r*S*2;if(rr<.6)continue;const rr2=rr*rr;
+    const ax=Math.max(1,cx-rr|0),bx=Math.min(w-2,cx+rr+1|0),ay=Math.max(1,cy-rr|0),by=Math.min(h-2,cy+rr+1|0);if(ax>bx||ay>by)continue;
+    if(ax<x0)x0=ax;if(bx>x1)x1=bx;if(ay<y0)y0=ay;if(by>y1)y1=by;
+    for(let y=ay;y<=by;y++){const dy=y-cy,dy2=dy*dy,row=y*w;for(let x=ax;x<=bx;x++){const dx=x-cx,d2=dx*dx+dy2;if(d2<rr2){const u=1-d2/rr2;F[row+x]+=u*u*u}}}}
+   if(x1<x0)return;
+   const fade=Math.max(0,Math.min(1,(this.life+.9-this.age)/.9)),T=.42,A0=T*.82,AR=T*.36;
+   const lx=-.42,ly=-.62,lz=.66,hx=lx,hy=ly,hz=lz+1,hn=Math.hypot(hx,hy,hz),Hx=hx/hn,Hy=hy/hn,Hz=hz/hn,K=cream?1.8:2.5,SP=cream?18:46,SI=cream?.45:.95;
+   for(let y=y0;y<=y1;y++){const row=y*w;for(let x=x0;x<=x1;x++){const i=row+x,f=F[i],o4=i*4;
+    if(f<A0){D8[o4+3]=0;continue}
+    let a=(f-A0)/AR;if(a>1)a=1;
+    let nx=-(F[i+1]-F[i-1])*K,ny=-(F[i+w]-F[i-w])*K;const nl=1/Math.sqrt(nx*nx+ny*ny+1);nx*=nl;ny*=nl;const nz=nl;
+    const df=Math.max(0,nx*lx+ny*ly+nz*lz),sp=Math.pow(Math.max(0,nx*Hx+ny*Hy+nz*Hz),SP)*SI,rim=1-nz*.55-.45,th=Math.min(1,(f-T)*1.6);
+    const sh=(.7+.42*df)*(1-.4*Math.max(0,rim))*(.9+.1*th);
+    D8[o4]=Math.min(255,cr*sh+255*sp);D8[o4+1]=Math.min(255,cg*sh+255*sp);D8[o4+2]=Math.min(255,cb*sh+255*sp);
+    D8[o4+3]=255*Math.min(1,a*(tr+(1-tr)*(1-th)*.0+sp))*fade}}
+   og.clearRect(0,0,w,h);og.putImageData(img,0,0,x0,y0,x1-x0+1,y1-y0+1);
+   g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(oc,0,0,w,h,-1/S,-1/S,w/S,h/S)};
+ }
+ const liquids=()=>items.filter(o=>o.liq);
+ function cap(){const l=liquids();if(l.length>=2)l[0].end()}
+ function splash(x,y,col,o={}){cap();const L=add(new Liquid(col,o)),s=Math.min(W,H);
+  for(let i=0;i<16;i++){const a=R(0,TAU),v=R(0,1)*s*.9;L.p(x+R(-8,8),y+R(-8,8),R(s*.028,s*.06),Math.cos(a)*v,Math.sin(a)*v,{drag:10,stop:16})}
+  const arms=R(10,16)|0;
+  for(let k=0;k<arms;k++){const a=k/arms*TAU+R(-.22,.22),v0=R(.55,1.5)*s*2.1,n=R(4,9)|0,r0=s*R(.013,.024);
+   for(let j=0;j<n;j++){const v=v0*(.25+.75*(j+1)/n)*R(.92,1.04),aa=a+R(-.04,.04);L.p(x,y,r0*(1-j/n*.55)*R(.8,1.15),Math.cos(aa)*v,Math.sin(aa)*v,{drag:7,stop:24})}
+   if(Math.random()<.6){const v=v0*R(1.05,1.3);L.p(x,y,r0*R(.7,1.1),Math.cos(a)*v,Math.sin(a)*v,{drag:6.5,stop:26})}}
+  for(let i=0;i<90;i++){const a=R(0,TAU),v=R(.5,2.4)*s*1.5;L.p(x,y,R(1.2,4.6),Math.cos(a)*v,Math.sin(a)*v,{drag:R(5,8),stop:30})}
+  return L}
+ function drip(col){cap();const L=add(new Liquid(col,{life:3.6,runR:0,runP:1,minR:3.5,decay:.988}));
+  for(let x=-24;x<W+24;x+=15)L.p(x,-10+R(-3,4),0,0,0,{fix:0,st:1,gr:R(15,23)});
+  const n=Math.max(10,Math.round(W/34));
+  for(let i=0;i<n;i++){const q=L.p(R(0,W),R(2,10),0,0,0,{st:1,gr:R(9,17),delay:R(0,.9)});q.run=R(.3,1);q.wob=R(0,TAU)}
+  return L}
+
+ /* ---- solids: rigid pieces with gravity, drag, tumble, bounce ---- */
+ function Solids(o={}){const ps=[];this.ps=ps;this.layer=1;this.age=0;this.life=o.life||3.3;const G=o.G===undefined?2100:o.G;
+  this.p=q=>{ps.push({vx:0,vy:0,a:R(0,TAU),va:R(-8,8),f:R(0,TAU),vf:R(-9,9),drag:.35,b:.34,fr:.72,g:1,sz:8,al:1,...q});};
+  this.step=dt=>{this.age+=dt;
+   for(let n=ps.length-1;n>=0;n--){const q=ps[n];
+    if(q.delay>0){q.delay-=dt;continue}
+    if(q.life!==undefined){q.life-=dt;if(q.life<=0){ps.splice(n,1);continue}}
+    if(q.tick)q.tick(q,dt,this);
+    const k=Math.exp(-q.drag*dt);q.vx*=k;q.vy=q.vy*k+G*q.g*dt;
+    if(q.stick&&!q.st){if(q.vx*q.vx+q.vy*q.vy<900){q.st=1}}
+    if(q.st){q.vx=q.vy=0;continue}
+    q.x+=q.vx*dt;q.y+=q.vy*dt;q.a+=q.va*dt;q.f+=q.vf*dt;
+    if(q.floor!==false&&q.y+q.sz>H){q.y=H-q.sz;if(q.vy>0)q.vy*=-q.b;q.vx*=q.fr;q.va=q.roll?q.vx/q.sz:q.va*q.fr;q.vf*=.5;if(Math.abs(q.vy)<70)q.vy=0}
+   }
+   return this.age<this.life+.7&&(ps.length||this.age<.3)};
+  this.draw=g=>{const fade=Math.max(0,Math.min(1,(this.life+.7-this.age)/.7));
+   for(const q of ps){if(q.delay>0)continue;g.save();g.globalAlpha=fade*q.al*(q.life!==undefined&&q.life<.25?q.life/.25:1);g.translate(q.x,q.y);g.rotate(q.a);if(q.tumble!==false)g.scale(1,.35+.65*Math.abs(Math.cos(q.f)));q.paint(g,q);g.restore()}}
+ }
+ const sprite=(c)=>(g,q)=>g.drawImage(c,-c.width/2,-c.height/2);
+
+ /* textures of each flavour image, to cut real crumbs and chunks from */
+ const TX={};
+ function tex(k){if(TX[k])return TX[k];const t={ready:false};TX[k]=t;const im=new Image();im.onload=()=>{const s=Math.min(1,360/Math.max(im.width,im.height)),c=mk(im.width*s,im.height*s),x=c.getContext('2d');x.drawImage(im,0,0,c.width,c.height);
+   t.c=c;t.d=x.getImageData(0,0,c.width,c.height).data;t.ready=true};im.src=`img/fl2/${k}.webp`;return t}
+ FK.forEach(([k,c])=>{if(c.crumbs)tex(c.crumbs);if(c.chunks)tex(c.chunks)});
+ function frag(t,r,flaky){if(!t.ready)return null;const c=t.c,w=c.width,h=c.height,d=t.d;
+  for(let tries=0;tries<40;tries++){const px=R(r,w-r)|0,py=R(r,h-r)|0;let ok=true;
+   for(let k=0;k<8&&ok;k++){const a=k/8*TAU,sx=px+Math.cos(a)*r*.85|0,sy=py+Math.sin(a)*r*.85|0;if(d[(sy*w+sx)*4+3]<250)ok=false}
+   if(d[(py*w+px)*4+3]<250)ok=false;if(!ok)continue;
+   const n=R(5,9)|0,pts=[];for(let k=0;k<n;k++){const a=k/n*TAU+R(-.25,.25),rr=r*(flaky?R(.35,1):R(.62,1));pts.push([Math.cos(a)*rr*(flaky?1.6:1),Math.sin(a)*rr])}
+   const o=mk(r*3.4+6,r*2.2+6),x=o.getContext('2d'),cx=o.width/2,cy=o.height/2;
+   x.beginPath();pts.forEach(([a,b],i)=>i?x.lineTo(cx+a,cy+b):x.moveTo(cx+a,cy+b));x.closePath();x.save();x.clip();
+   x.drawImage(c,cx-px,cy-py);
+   const gr=x.createLinearGradient(cx-r,cy-r,cx+r,cy+r);gr.addColorStop(0,'rgba(255,255,255,.16)');gr.addColorStop(.5,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.32)');x.fillStyle=gr;x.fill();
+   x.lineWidth=Math.max(1,r*.18);x.strokeStyle='rgba(40,20,8,.35)';x.stroke();x.restore();
+   const col=[d[(py*w+px)*4],d[(py*w+px)*4+1],d[(py*w+px)*4+2]];return{c:o,col}}
+  return null}
+ function crumbs(x,y,k,o={}){const t=tex(k),Sd=add(new Solids({life:3.2}));const sc=Math.min(1.25,Math.max(.7,W/1440));
+  const burst=(n,r0,r1,v0,v1,fl)=>{for(let i=0;i<n;i++){const r=R(r0,r1)*sc,f=frag(t,Math.min(24,r/sc),fl);if(!f)continue;const a=R(-Math.PI*.95,-Math.PI*.05)+(Math.random()<.2?Math.PI:0),v=R(v0,v1);
+   Sd.p({x:x+R(-10,10),y:y+R(-10,10),vx:Math.cos(a)*v,vy:Math.sin(a)*v-R(0,220),sz:r*.55,b:R(.2,.42),fr:.62,drag:R(.2,.6),va:R(-14,14),vf:R(-12,12),paint:(g)=>{const s=r/(f.c.height/2.2-3);g.scale(s*.9,s*.9);g.drawImage(f.c,-f.c.width/2,-f.c.height/2)}})}};
+  burst(o.big||6,30,52,500,1100,o.flaky);burst(28,11,22,650,1500,o.flaky);
+  for(let i=0;i<70;i++){const f=t.ready?frag(t,4,o.flaky):null,col=f?f.col:[180,120,60],r=R(1.4,4)*sc,a=R(0,TAU),v=R(300,1600),pts=[];for(let k=0;k<5;k++){const aa=k/5*TAU+R(-.3,.3);pts.push([Math.cos(aa)*r*R(.6,1.2),Math.sin(aa)*r*R(.6,1.2)])}
+   const c=`rgb(${col[0]},${col[1]},${col[2]})`;Sd.p({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-300,sz:r*.6,b:.25,drag:R(.6,1.6),va:R(-20,20),paint:g=>{g.fillStyle=c;g.beginPath();pts.forEach(([a,b],i)=>i?g.lineTo(a,b):g.moveTo(a,b));g.fill()}})}
+  if(o.dust){const c=o.dust;for(let i=0;i<120;i++){const a=R(0,TAU),v=R(80,700),r=R(.6,2.2);Sd.p({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g:.06,drag:R(2.5,4),sz:r,al:R(.3,.7),tumble:false,floor:false,life:R(1.5,3.2),paint:g=>{g.fillStyle=c;g.beginPath();g.arc(0,0,r,0,TAU);g.fill()}})}}
+  return Sd}
+ function chunks(x,y,k,n){const t=tex(k),Sd=add(new Solids({life:3}));
+  for(let i=0;i<n;i++){const r=R(18,34),f=frag(t,Math.min(24,r));if(!f)continue;const a=R(0,TAU),v=R(700,1500);
+   Sd.p({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-350,sz:r*.6,b:.22,fr:.55,drag:R(.4,.9),va:R(-10,10),vf:R(-10,10),paint:g=>{g.drawImage(f.c,-f.c.width/2,-f.c.height/2)}})}}
+
+ /* popping candy crystals */
+ function crackle(x,y,cols){const Sd=add(new Solids({life:3.1})),SP=add(new Solids({life:3.1,G:0}));SP.layer=2;
+  const spark=(px,py,c)=>{for(let j=0;j<6;j++){const a=R(0,TAU),v=R(120,420);SP.p({x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v,drag:6,tumble:false,floor:false,life:R(.18,.38),paint:(g,q)=>{g.globalCompositeOperation='lighter';g.fillStyle=c;g.beginPath();g.arc(0,0,1.6,0,TAU);g.fill();g.globalAlpha*=.35;g.beginPath();g.arc(0,0,5,0,TAU);g.fill()}})}};
+  for(let i=0;i<90;i++){const c=P(cols),r=R(4,11)*(i<12?1.6:1),n=R(4,7)|0,pts=[];for(let k=0;k<n;k++){const a=k/n*TAU+R(-.35,.35);pts.push([Math.cos(a)*r*R(.55,1.1),Math.sin(a)*r*R(.55,1.1)])}
+   const a=R(-Math.PI*.98,-Math.PI*.02),v=R(350,1400),[cr,cg,cb]=hex(c);
+   Sd.p({x:x+R(-6,6),y:y+R(-6,6),vx:Math.cos(a)*v,vy:Math.sin(a)*v,sz:r*.7,b:R(.45,.65),fr:.8,drag:.5,va:R(-25,25),vf:R(-20,20),pop:R(.15,1.6),
+    tick:(q,dt)=>{q.pop-=dt;if(q.pop<=0){q.pop=R(.25,1.1);q.vy-=R(350,850);q.vx+=R(-260,260);q.va+=R(-30,30);if(Math.random()<.7)spark(q.x,q.y,c)}},
+    paint:g=>{const gr=g.createLinearGradient(-r,-r,r,r);gr.addColorStop(0,`rgba(${Math.min(255,cr+90)},${Math.min(255,cg+90)},${Math.min(255,cb+90)},.95)`);gr.addColorStop(.55,`rgba(${cr},${cg},${cb},.9)`);gr.addColorStop(1,`rgba(${cr*.55|0},${cg*.55|0},${cb*.55|0},.95)`);
+     g.fillStyle=gr;g.beginPath();pts.forEach(([a,b],i)=>i?g.lineTo(a,b):g.moveTo(a,b));g.closePath();g.fill();g.lineWidth=.8;g.strokeStyle='rgba(255,255,255,.75)';g.beginPath();g.moveTo(pts[0][0],pts[0][1]);g.lineTo(pts[1][0],pts[1][1]);g.stroke();
+     g.fillStyle='rgba(255,255,255,.85)';g.beginPath();g.arc(-r*.25,-r*.25,Math.max(.6,r*.14),0,TAU);g.fill()}})}
+  for(let i=0;i<10;i++)spark(x+R(-20,20),y+R(-20,20),P(cols))}
+
+ /* rising fizz */
+ function bubbles(x,y,col,dur=1.6){const Sd=add(new Solids({life:3,G:0})),[cr,cg,cb]=hex(col);Sd.layer=2;let em=0,tt=0;
+  const one=(px,py,r)=>{const ph=R(0,TAU),fq=R(5,11),amp=R(14,50);Sd.p({x:px,y:py,vx:0,vy:R(-60,-160),sz:r,r,drag:1.3,tumble:false,floor:false,life:R(1.3,2.6),a:0,va:0,
+    tick:(q,dt)=>{q.vy-=R(500,900)*dt;q.vx=Math.cos(tt*fq+ph)*amp;q.r=Math.min(q.r*(1+dt*.25),r*1.6);if(q.y<-20)q.life=0},
+    paint:(g,q)=>{const r=q.r,gr=g.createRadialGradient(-r*.3,-r*.35,r*.05,0,0,r);gr.addColorStop(0,'rgba(255,255,255,.55)');gr.addColorStop(.35,`rgba(${cr},${cg},${cb},.05)`);gr.addColorStop(.85,`rgba(${cr},${cg},${cb},.18)`);gr.addColorStop(1,`rgba(${cr},${cg},${cb},.6)`);
+     g.fillStyle=gr;g.beginPath();g.arc(0,0,r,0,TAU);g.fill();g.lineWidth=Math.max(.7,r*.08);g.strokeStyle=`rgba(255,255,255,.55)`;g.beginPath();g.arc(0,0,r*.72,Math.PI*1.1,Math.PI*1.45);g.stroke()}})};
+  for(let i=0;i<30;i++)one(x+R(-40,40),y+R(-30,30),R(2,9));
+  const tk={layer:2,age:0,step(dt){this.age+=dt;tt+=dt;em+=dt*70;while(em>1&&this.age<dur){em--;one(R(0,W),H+R(5,30),R(1.5,11))}return this.age<dur},draw(){}};add(tk)}
+
+ /* lightning */
+ function zap(x,y,cols){const bolts=[];const gen=()=>{bolts.length=0;const n=R(3,6)|0;
+   const path=(x0,y0,x1,y1,dis,dep)=>{let pts=[[x0,y0],[x1,y1]];for(let s=0;s<7;s++){const np=[];for(let i=0;i<pts.length-1;i++){const [a,b]=pts[i],[c,d]=pts[i+1],mx=(a+c)/2,my=(b+d)/2,l=Math.hypot(c-a,d-b);np.push(pts[i],[mx+(-(d-b)/l)*R(-1,1)*l*dis,my+((c-a)/l)*R(-1,1)*l*dis])}np.push(pts[pts.length-1]);pts=np}
+    bolts.push({pts,w:dep?1:2.6});if(dep<2)for(let k=0;k<3;k++){if(Math.random()<.55){const i=R(pts.length*.2,pts.length*.8)|0,[a,b]=pts[i],ang=Math.atan2(pts[i+1][1]-b,pts[i+1][0]-a)+R(-.9,.9),l=R(80,260)/(dep+1);path(a,b,a+Math.cos(ang)*l,b+Math.sin(ang)*l,.2,dep+1)}}};
+   for(let i=0;i<n;i++){const a=R(0,TAU),l=Math.hypot(W,H);path(x,y,x+Math.cos(a)*l,y+Math.sin(a)*l,.18,0)}};
+  gen();const fl=[[0,.07],[.12,.2],[.28,.33],[.46,.52],[.7,.74]];
+  add({layer:3,age:0,step(dt){const p=this.age;this.age+=dt;if(fl.some(([a])=>p<a&&this.age>=a))gen();return this.age<.8},
+   draw(g){const on=fl.some(([a,b])=>this.age>=a&&this.age<b);if(!on)return;g.globalCompositeOperation='lighter';
+    g.fillStyle='rgba(255,248,200,.10)';g.fillRect(0,0,W,H);const rg=g.createRadialGradient(x,y,0,x,y,Math.max(W,H)*.5);rg.addColorStop(0,'rgba(255,240,150,.35)');rg.addColorStop(1,'rgba(255,240,150,0)');g.fillStyle=rg;g.fillRect(0,0,W,H);
+    g.lineJoin=g.lineCap='round';for(const b of bolts){g.beginPath();b.pts.forEach(([a,c],i)=>i?g.lineTo(a,c):g.moveTo(a,c));
+     g.strokeStyle=cols[1];g.globalAlpha=.28;g.lineWidth=b.w*7;g.shadowColor=cols[0];g.shadowBlur=30;g.stroke();g.shadowBlur=0;g.globalAlpha=.85;g.strokeStyle=cols[0];g.lineWidth=b.w*2;g.stroke();g.globalAlpha=1;g.strokeStyle='#fff';g.lineWidth=b.w*.9;g.stroke()}}});
+  const Sd=add(new Solids({life:1.6}));Sd.layer=3;for(let i=0;i<60;i++){const a=R(0,TAU),v=R(400,1500);Sd.p({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-200,sz:1,b:.5,drag:1.2,tumble:false,life:R(.5,1.4),
+   paint:(g,q)=>{g.rotate(-q.a);g.globalCompositeOperation='lighter';g.strokeStyle=P(cols);g.lineWidth=1.6;g.beginPath();g.moveTo(0,0);g.lineTo(-q.vx*.018,-q.vy*.018);g.stroke()}})}}
+
+ /* cereal rings, blueberries, watermelon seeds */
+ const RS=[];function ringSprite(){if(RS.length>5)return P(RS);const r=R(19,28),c=mk(r*2+4,r*2+4),x=c.getContext('2d'),cx=r+2;
+  const gr=x.createRadialGradient(cx-r*.35,cx-r*.4,r*.1,cx,cx,r*1.05);gr.addColorStop(0,'#a8683b');gr.addColorStop(.55,'#6b3a1c');gr.addColorStop(1,'#2e160a');
+  x.fillStyle=gr;x.beginPath();x.arc(cx,cx,r,0,TAU);x.arc(cx,cx,r*.4,0,TAU,true);x.fill('evenodd');
+  const ig=x.createRadialGradient(cx+r*.12,cx+r*.12,r*.3,cx,cx,r*.62);ig.addColorStop(0,'rgba(20,8,2,.7)');ig.addColorStop(1,'rgba(20,8,2,0)');x.fillStyle=ig;x.beginPath();x.arc(cx,cx,r*.62,0,TAU);x.arc(cx,cx,r*.4,0,TAU,true);x.fill('evenodd');
+  for(let i=0;i<70;i++){const a=R(0,TAU),d=R(r*.44,r*.97);x.fillStyle=Math.random()<.5?'rgba(255,220,180,.12)':'rgba(0,0,0,.18)';x.beginPath();x.arc(cx+Math.cos(a)*d,cx+Math.sin(a)*d,R(.4,1.2),0,TAU);x.fill()}
+  x.strokeStyle='rgba(255,225,190,.35)';x.lineWidth=1.4;x.beginPath();x.arc(cx,cx,r*.78,Math.PI*1.05,Math.PI*1.5);x.stroke();RS.push(c);return c}
+ function rings(x,y){const Sd=add(new Solids({life:3.4}));
+  for(let i=0;i<34;i++){const c=ringSprite(),top=i>=12,a=R(-Math.PI*.95,-Math.PI*.05),v=R(500,1300);
+   Sd.p(top?{x:R(0,W),y:-R(20,300),vx:R(-60,60),vy:R(0,200),sz:c.width*.3,b:R(.35,.55),fr:.75,va:R(-6,6),vf:R(-8,8),paint:sprite(c),delay:R(0,.6)}
+    :{x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,sz:c.width*.3,b:R(.35,.55),fr:.75,va:R(-10,10),vf:R(-12,12),paint:sprite(c)})}}
+ const BS=[];function berry(){if(BS.length>4)return P(BS);const r=R(14,21),c=mk(r*2+4,r*2+4),x=c.getContext('2d'),cx=r+2;
+  const gr=x.createRadialGradient(cx-r*.35,cx-r*.4,r*.1,cx,cx,r);gr.addColorStop(0,'#5a62a8');gr.addColorStop(.45,'#2c2f6b');gr.addColorStop(1,'#0d0c22');x.fillStyle=gr;x.beginPath();x.arc(cx,cx,r,0,TAU);x.fill();
+  x.fillStyle='rgba(170,180,230,.16)';x.beginPath();x.arc(cx,cx,r,0,TAU);x.fill();
+  x.fillStyle='rgba(255,255,255,.55)';x.beginPath();x.ellipse(cx-r*.38,cx-r*.42,r*.22,r*.13,-.6,0,TAU);x.fill();
+  x.strokeStyle='#14112b';x.lineWidth=1.3;x.beginPath();for(let k=0;k<5;k++){const a=k/5*TAU;x.moveTo(cx+r*.1,cx-r*.55);x.lineTo(cx+r*.1+Math.cos(a)*r*.22,cx-r*.55+Math.sin(a)*r*.22)}x.stroke();BS.push(c);return c}
+ function berries(x,y){const Sd=add(new Solids({life:3.2}));for(let i=0;i<22;i++){const c=berry(),a=R(-Math.PI*.95,-Math.PI*.05),v=R(400,1200);Sd.p({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,sz:c.width/2-2,b:.45,fr:.85,roll:true,tumble:false,va:R(-8,8),paint:sprite(c)})}}
+ function seeds(x,y){const Sd=add(new Solids({life:3.2,G:0}));const s=Math.min(W,H);for(let i=0;i<26;i++){const a=R(0,TAU),v=R(.3,1.2)*s*1.8,r=R(4,6.5);
+  Sd.p({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,drag:7,stick:true,floor:false,tumble:false,a:a+Math.PI/2,va:0,sz:r,paint:g=>{const gr=g.createLinearGradient(-r,-r,r,r);gr.addColorStop(0,'#4a3a32');gr.addColorStop(1,'#0c0806');g.fillStyle=gr;g.beginPath();g.moveTo(0,-r*1.3);g.bezierCurveTo(r*.9,-r*.4,r*.8,r,0,r);g.bezierCurveTo(-r*.8,r,-r*.9,-r*.4,0,-r*1.3);g.fill();g.fillStyle='rgba(255,255,255,.45)';g.beginPath();g.ellipse(-r*.25,-r*.2,r*.15,r*.35,0,0,TAU);g.fill()}})}}
+
+ const RM=matchMedia('(prefers-reduced-motion:reduce)'),lastT=new Map();
+ return (i,x,y)=>{if(RM.matches)return;const t=performance.now();if(t-(lastT.get('g')||0)<350)return;lastT.set(i,t);lastT.set('g',t);
+  const c=FK[i][1];
+  if(c.liquid)splash(x,y,c.liquid,{tr:c.tr,cream:c.cream,runR:c.cream?16:12,runP:c.cream?.3:.38});
+  if(c.drip)drip(c.drip);
+  if(c.seeds)seeds(x,y);
+  if(c.chunks)chunks(x,y,c.chunks,c.liquid?7:0);
+  if(c.crumbs)crumbs(x,y,c.crumbs,{dust:c.dust,flaky:c.crumbs==='croissant',big:c.drip?3:5});
+  if(c.crackle)crackle(x,y,c.crackle);
+  if(c.bubbles)bubbles(x,y,c.bubbles,c.zap?1:1.6);
+  if(c.zap)zap(x,y,c.zap);
+  if(c.rings)rings(x,y);
+  if(c.berries)berries(x,y)}})();
+const flTile=(f,i)=>`<button type="button" class="${FK[i][1].photo?'ph':''}" style="--c:${f[1]};--t:${f[3]||'#111'}" data-f="${i}"><span class="im"><img src="img/fl2/${FK[i][0]}.webp" alt="" loading="lazy"></span><b>${f[0]}</b></button>`;
+const flShow=(b,ev)=>{const i=+b.dataset.f;$$('#fw button').forEach(x=>x.classList.toggle('on',x===b));const t=$('#ftxt');t.innerHTML=`<b style="color:${F[i][1]}">${F[i][0]}</b> ${F[i][2]}`;const r=b.getBoundingClientRect();FX(i,ev&&ev.clientX?ev.clientX:r.left+r.width/2,ev&&ev.clientY?ev.clientY:r.top+r.height/2)};
+$('#fw').innerHTML=F.map(flTile).join('');
+$('#fw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)flShow(b,e)});
 $('#tg').innerHTML=T.map((t,i)=>`<a class="tm rv d${i%4}" href="${t[2]?'https://www.instagram.com/'+t[2]+'/':ATH}" target="_blank" rel="noopener"><b>${t[0]}</b><span>${t[1]}</span><em>${t[2]?'@'+t[2]:'Athletes page'} ↗</em></a>`).join('');
 
 /* ---------- chapters ---------- */
@@ -1161,23 +1518,25 @@ const menu=$('#menu'),mb=$('#mb');
 const tm=o=>{menu.classList.toggle('o',o);mb.setAttribute('aria-expanded',o)};
 mb.onclick=()=>tm(!menu.classList.contains('o'));$('#mc').onclick=()=>tm(false);
 $('#mnav').addEventListener('click',e=>{if(e.target.closest('a'))tm(false)});
-$$('.tabs [role=tab]').forEach(t=>t.addEventListener('click',()=>{$$('.tabs [role=tab]').forEach(x=>x.setAttribute('aria-selected',x===t));$$('.club').forEach(c=>c.classList.toggle('on',c.id===t.getAttribute('aria-controls')))}));
+
 const lb=$('#lb');
-document.addEventListener('click',e=>{if(document.body.classList.contains('dk'))return;const f=e.target.closest('.mos figure,.cg figure,.pstrip figure,.tg2 figure,.wr .ph,[data-zoom]');if(!f)return;const im=f.tagName==='IMG'?f:f.querySelector('img');if(!im)return;$('img',lb).src=im.currentSrc||im.src;$('img',lb).alt=im.alt;lb.showModal()});
+document.addEventListener('click',e=>{if(document.body.classList.contains('dk'))return;const f=e.target.closest('.mos figure,.cg figure,.pstrip figure,.tg2 figure,.wr .ph,.hgal figure,.fcs figure,[data-zoom]');if(!f)return;const im=f.tagName==='IMG'?f:f.querySelector('img');if(!im)return;$('img',lb).src=im.currentSrc||im.src;$('img',lb).alt=im.alt;lb.showModal()});
 $$('.wd').forEach(h=>{let n=0;const walk=el=>{[...el.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return}const o=document.createElement('span');o.className='w';const i=document.createElement('span');i.textContent=w;i.style.setProperty('--i',n++);o.append(i);f.append(o)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};walk(h)});
 const count=el=>{const to=+el.dataset.count,suf=el.dataset.suf||'',plain='plain'in el.dataset,from=plain?to-40:0,t0=performance.now(),d=1500;const tick=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(from+(to-from)*(1-(1-k)**3));el.textContent=v+suf;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');$$('[data-count]',e.target).forEach(count);ro.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -5% 0px'});
 $$('.rv,.wd').forEach(el=>ro.observe(el));
-const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(document.body.classList.contains('dk'))return;if(e.isIntersecting){v.preload='auto';const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{threshold:.2});
+const vis=new Set();const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting)vis.add(v);else vis.delete(v);if(document.body.classList.contains('dk'))return;if(e.isIntersecting){v.preload='auto';const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{threshold:.2});
 $$('main video').forEach(v=>vo.observe(v));
+/* phones that block autoplay (battery saver): start visible videos on the first touch */
+const kickV=()=>{const L=document.body.classList.contains('dk')?$$('.sl.on video'):[...vis];L.forEach(v=>{if(v.paused){v.preload='auto';const p=v.play();p&&p.catch(()=>{})}})};['touchstart','touchend','click','keydown'].forEach(t=>addEventListener(t,kickV,{passive:true}));
+addEventListener('scroll',()=>{clearTimeout(kickV.t);kickV.t=setTimeout(kickV,150)},{passive:true});
 
 /* ---------- floating products: [key, x(vw centre), scale, rotation, row] ---------- */
 const A={isolate:1.51,crealuxe:1.59,hydra:1.59,whey80:1.51,milkiso:1.52,cream:1.27,cream2:1.27,sauce:1.33,isolate1:1.36,mag3:1.14,rings:1.2,brownie1:1.03,tender:.3,wheynova:1.51,isoluxe:1.51,intrawork:1.36};
 const FLY={start:[['isolate',81,1,-6,0],['crealuxe',74,.6,8,1],['hydra',88,.6,-6,1]],
-about:[['whey80',80,.95,6,0],['milkiso',83,.62,-8,1]],
+about:[['whey80bc',80,.95,6,0],['milkiso',83,.62,-8,1]],
 flavour:[['cream',74,.72,-8,0],['cream2',88,.72,8,0],['sauce',81,.72,-4,1]],
 team:[['isolate1',80,1,6,0],['mag3',82,.6,-6,1]],
-care:[['rings',75,.8,-6,0],['brownie1',88,.6,8,0],['tender',81,.9,-4,1]],
 partner:[['wheynova',75.5,.82,6,0],['isoluxe',89,.66,-6,0],['intrawork',81,.72,4,1]]};
 const fly=$('#fly'),fps=$$('.fp'),cur=['','',''];let mx=0,my=0,cfg=[],pos=[];
 const layout=()=>{const W=fps[0].offsetWidth,vh=innerHeight,top=.15*vh,bot=.92*vh,gap=.03*vh;const rows=[];cfg.forEach(c=>{const h=W*(A[c[0]]||1.4)*c[2];rows[c[4]]=Math.max(rows[c[4]]||0,h)});const tot=rows.reduce((a,b)=>a+b,0)+gap*(rows.length-1),k=Math.min(1,(bot-top)/tot);let y=top+((bot-top)-tot*k)/2;const ry=rows.map(h=>{const r=y;y+=(h+gap)*k;return r});pos=cfg.map(c=>({x:c[1],y:ry[c[4]],s:c[2]*k,r:c[3]}))};
@@ -1203,11 +1562,11 @@ const deck=$('#deck'),stage=$('#stage'),sls=$$('.sl',stage);let si=0;
 $('#dvals').innerHTML=V.map(v=>`<div style="border:1px solid var(--line);border-radius:20px;padding:18px 22px;background:var(--bg3)"><b style="font:italic 700 30px var(--k);color:var(--gold)">${v[0]}</b><p style="font-size:19px;margin:6px 0 0;line-height:1.35">${v[1]}</p></div>`).join('');
 $('#dsteps').innerHTML=S.map((s,i)=>`<div style="border:1px solid var(--line);border-radius:20px;padding:18px 22px;background:var(--bg3)"><span style="font-size:18px;color:var(--gold)">0${i+1} · ${s[1]}</span><b style="display:block;font:italic 700 34px var(--k)">${s[0]}</b></div>`).join('');
 $('#ding').innerHTML=[...I1,...I2].map(([f,n],i)=>`<span class="a" style="--d:${Math.min(i>>2,9)+2};background:#fff;border-radius:14px;height:82px;padding:10px 12px;display:flex;align-items:center;justify-content:center"><img src="img/pat/${f}.webp" alt="${n}" style="max-width:100%;max-height:100%;object-fit:contain"></span>`).join('');
-$('#dflags').innerHTML=COUNTRIES.map(c=>`<span class="pill">${c}</span>`).join('');
+
 const CATK={protein:['isolate','whey80','wheynova'],creatine:['crealuxe','clonapure','creatine'],perf:['prework','amino10','nostim'],hydra:['hydra','intrawork','intratrain'],health:['mag3','omega3','beauty'],food:['tender','cream','rings']};
 const pidx=k=>P.findIndex(p=>p[0]===k);
-$('#dcats').innerHTML=Object.entries(CATK).map(([c,ks],j)=>`<div class="a" style="--d:${j+2};background:linear-gradient(170deg,#2c3036,#1b1d21);border:1px solid var(--line);border-radius:26px;padding:22px 18px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:6px"><b style="font:italic 700 32px/1.1 var(--k);color:var(--gold);text-align:center;min-height:72px;display:flex;align-items:center">${CATS[c]}</b>${ks.map(k=>`<button data-p="${pidx(k)}" style="background:none;border:0;padding:0;width:140px;flex:1;min-height:0;max-height:140px"><img src="img/c/${k}.webp" alt="${esc(P[pidx(k)][1])}" style="width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 16px 16px rgba(0,0,0,.5))"></button>`).join('')}</div>`).join('');
-$('#dflav').innerHTML=F.map(f=>`<span style="background:${f[1]};color:${f[3]||'#111'};border-radius:999px;padding:12px 24px;font-size:24px;font-weight:500">${f[0]}</span>`).join('');
+const DK=['isolate','whey80','isoluxe','crealuxe','map','hydra','beauty','nasal','tender','flapjack'];$('#dcats').innerHTML=P.map((p,i)=>[p,i]).filter(([p])=>DK.includes(p[0])).map(([p,i],j)=>`<button data-p="${i}" class="a" style="--d:${Math.min(j,6)+2};background:none;border:0;padding:0;text-align:left;color:#fff;display:flex;flex-direction:column;min-height:0;cursor:pointer"><span style="flex:1;min-height:0;border-radius:22px;overflow:hidden;background:#111;display:block">${PM[p[0]]==='v'?`<video src="vid/p/${p[0]}.mp4" poster="vid/p/${p[0]}.jpg" muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;display:block"></video>`:`<img src="img/lp/${p[0]}.webp" alt="" style="width:100%;height:100%;object-fit:cover;display:block">`}</span><b style="font-size:22px;font-weight:500;margin-top:12px;line-height:1.2">${esc(p[1])}</b></button>`).join('');
+$('#dflav').innerHTML=F.map(flTile).join('');$$('#dflav button').forEach(b=>{const go=e=>{const i=+b.dataset.f;FX(i,e.clientX||innerWidth/2,e.clientY||innerHeight/2)};b.addEventListener('click',go)});
 $('#dteam').innerHTML=T.slice(0,12).map(t=>`<div style="border:1px solid var(--line);border-radius:18px;padding:16px 20px;background:var(--bg3)"><b style="font:italic 700 26px/1.1 var(--k);display:block">${t[0]}</b><span style="font-size:18px;color:var(--mute)">${t[1]}</span></div>`).join('');
 $('#dwhy').innerHTML=WHY.map((w,i)=>`<div class="a" style="--d:${i+2};display:flex;gap:22px;align-items:flex-start"><b style="font:italic 700 52px/1 var(--k);color:var(--gold);flex:none;width:104px;padding-right:8px">0${i+1}</b><div><b style="font:italic 700 36px/1.1 var(--k);display:block">${w[0]}</b><p class="sm" style="margin:8px 0 0;color:var(--mute)">${w[1]}</p></div></div>`).join('');
 const fit=()=>{stage.style.setProperty('--s',Math.min(innerWidth/1920,innerHeight/1080))};
@@ -1235,6 +1594,19 @@ if(location.hash==='#present')openDeck(0);
 else if(location.hash){const t=document.getElementById(location.hash.slice(1));t&&setTimeout(()=>t.scrollIntoView(),50)}
 window.__deck={openDeck,show,closeDeck};
 }
+
+const EUM_T={countries:['Spain','France','Belgium','Luxembourg','Germany','Netherlands','Italy','Austria','Croatia','Slovenia','Czechia','Hungary','Poland','Ireland','Greece','Cyprus','Switzerland'],stops:[
+{t:'Toledo',s:'Headquarters, factory and R&D lab',d:'In Yuncos we formulate and make everything we sell. Close by, in Numancia de la Sagra, HAC Sport Center is our home for padel.',tag:'Yuncos · Toledo',c:'toledo',z:2.3,hl:['Spain'],b:[['factory','toledo',-46],['padel','toledo',56,.8]]},
+{t:'Fitness Park',s:'Every one of their gyms in Spain',d:'Since 2024 we have been in all 95 Fitness Park clubs in Spain: Madrid, Barcelona, Valencia, the Basque Country, Murcia, Zaragoza, Seville, Gran Canaria, Alicante, Cádiz, A Coruña, Cantabria and Almería.',tag:'95 clubs',c:'fp_madrid',z:1.9,hl:['Spain'],b:[['gym','fp_madrid',0,.45],['gym','fp_barcelona',0,.45],['gym','fp_valencia',0,.45],['gym','fp_pvasco',0,.45],['gym','fp_murcia',0,.45],['gym','fp_zaragoza',0,.45],['gym','fp_sevilla',0,.45],['gym','fp_canarias',0,.45],['gym','fp_alicante',0,.45],['gym','fp_cadiz',0,.45],['gym','fp_coruna',0,.45],['gym','fp_cantabria',0,.45],['gym','fp_almeria',0,.45]]},
+{t:'France',s:'Specialist shops',d:'Lescar, Castres, Montpellier and Oyonnax. The brand is also gaining recognition within Fitness Park.',tag:'France',c:'castres',z:1.7,hl:['France'],b:[['shop','lescar',0,.72],['shop','castres',0,.72],['shop','montpellier',0,.72],['shop','oyonnax',0,.72]]},
+{t:'Greece',s:'Points of sale',d:'Our products are already on shelves in Greece.',tag:'Greece',c:'greece',z:1.9,hl:['Greece'],b:[['shop','greece']]},
+{t:'Cyprus',s:'Distributor',d:'A distributor in Cyprus takes iO.GENIX to the eastern Mediterranean.',tag:'Cyprus',c:'cyprus',z:1.9,hl:['Cyprus'],b:[['warehouse','cyprus']]},
+{t:'Belgium',s:'New market',d:'iO.GENIX is now present in Belgium.',tag:'Belgium',c:'belgium',z:1.9,hl:['Belgium'],b:[['shop','belgium']]},
+{t:'Switzerland',s:'New market',d:'iO.GENIX is now present in Switzerland.',tag:'Switzerland',c:'swiss',z:1.9,hl:['Switzerland'],b:[['shop','swiss']]},
+{t:'Europe',s:'Shipping to 14 countries',d:'Online shop with 24–48 h delivery in Spain, the Decathlon marketplace and shipping to Spain, France, Belgium, Luxembourg, Germany, the Netherlands, Italy, Austria, Croatia, Slovenia, Czechia, Hungary, Poland and Ireland.',tag:'14 countries',z:1,hl:['Spain','France','Belgium','Luxembourg','Germany','Netherlands','Italy','Austria','Croatia','Slovenia','Czechia','Hungary','Poland','Ireland'],b:[['parcel','c_germany',0,.8],['parcel','c_ireland',0,.8],['parcel','c_netherlands',0,.8],['parcel','c_belgium',0,.8],['parcel','c_luxembourg',0,.8],['parcel','c_poland',0,.8],['parcel','c_czechia',0,.8],['parcel','c_austria',0,.8],['parcel','c_hungary',0,.8],['parcel','c_slovenia',0,.8],['parcel','c_croatia',0,.8],['parcel','c_italy',0,.8]]}]};
+if(window.initEUM){const q=x=>document.querySelector(x);initEUM(q('#eumw'),EUM_T);const ed=initEUM(q('#eumd'),EUM_T,{deck:true});new MutationObserver(()=>{if(ed.closest('.sl').classList.contains('on'))ed.eumShow()}).observe(ed.closest('.sl'),{attributes:true,attributeFilter:['class']})}
+
+document.querySelectorAll('.rc .snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentNode.querySelector('video'),on=v.muted;document.querySelectorAll('.rc video').forEach(x=>{x.muted=true;x.parentNode.querySelector('.snd').setAttribute('aria-pressed','false')});if(on){v.muted=false;v.currentTime=0;const p=v.play();p&&p.catch(()=>{});b.setAttribute('aria-pressed','true')}}));
 </script>
 </body>
 </html>
