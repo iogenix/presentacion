@@ -63,6 +63,7 @@ header .lg{width:clamp(110px,10vw,148px)}
 .hb button:hover{border-color:var(--gold);color:var(--gold)}
 #pr{background:var(--gold);color:#111;border-color:var(--gold);font-weight:500}
 #pr:hover{background:#fff;color:#111;border-color:#fff}
+.lng{display:flex;align-items:center;gap:2px;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:999px;min-height:44px;padding:4px;font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--mute);text-decoration:none}.lng span{display:grid;place-items:center;min-width:34px;height:34px;border-radius:999px;transition:background .2s,color .2s}.lng span.on{background:rgba(255,255,255,.14);color:#fff}.lng:hover{border-color:var(--gold)}.lng:hover span:not(.on){color:var(--gold)}.dctl .lng{min-height:48px;font-size:17px}.dctl .lng span{min-width:42px;height:38px}@media(max-width:520px){#pr .t{display:none}#pr{padding:0 16px}.lng span{min-width:30px}}
 #rail{position:fixed;right:clamp(10px,1.5vw,24px);top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:12px}
 #rail a{position:relative;display:block;width:14px;height:14px;text-decoration:none}
 #rail a i{position:absolute;left:3px;top:3px;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);transition:all .3s}
@@ -572,7 +573,7 @@ body.dk{overflow:hidden}
 <header>
   <a href="#start" aria-label="Volver al inicio"><img class="lg" src="img/logo_white.webp" alt="iO.GENIX"></a>
   <span id="chap">Bienvenida</span>
-  <div class="hb"><button id="pr" title="Presentar como diapositivas (P)">▶ Presentar</button><button id="mb" aria-expanded="false" aria-controls="menu">☰ <span class="t">Capítulos</span></button></div>
+  <div class="hb"><a class="lng" href="en.html" hreflang="en" lang="en" aria-label="English version" title="English version"><span class="on" aria-hidden="true">ES</span><span aria-hidden="true">EN</span></a><button id="pr" title="Presentar como diapositivas (P)">▶ <span class="t">Presentar</span></button><button id="mb" aria-expanded="false" aria-controls="menu">☰ <span class="t">Capítulos</span></button></div>
 </header>
 <nav id="rail" aria-label="Capítulos"></nav>
 <div id="menu" role="dialog" aria-label="Capítulos">
@@ -1200,7 +1201,7 @@ body.dk{overflow:hidden}
   </div>
 </section>
 
-<div class="dbar"><img src="img/logo_white.webp" alt="iO.GENIX"><span class="dt" id="dtitle"></span><div class="dctl"><span id="dnum"></span><button id="dprev" aria-label="Diapositiva anterior">←</button><button id="dnext" aria-label="Diapositiva siguiente">→</button><button id="dfs" aria-label="Pantalla completa">⛶</button><button id="dexit">Salir</button></div></div>
+<div class="dbar"><img src="img/logo_white.webp" alt="iO.GENIX"><span class="dt" id="dtitle"></span><div class="dctl"><span id="dnum"></span><button id="dprev" aria-label="Diapositiva anterior">←</button><button id="dnext" aria-label="Diapositiva siguiente">→</button><button id="dfs" aria-label="Pantalla completa">⛶</button><a class="lng" href="en.html" hreflang="en" lang="en" aria-label="English version" title="English version"><span class="on" aria-hidden="true">ES</span><span aria-hidden="true">EN</span></a><button id="dexit">Salir</button></div></div>
 <i id="dprog"></i>
 </div>
 </div>
@@ -1573,7 +1574,8 @@ const fit=()=>{stage.style.setProperty('--s',Math.min(innerWidth/1920,innerHeigh
 const show=n=>{si=Math.max(0,Math.min(sls.length-1,n));sls.forEach((s,i)=>{const on=i===si;s.classList.toggle('on',on);$$('video',s).forEach(v=>{if(on){v.preload='auto';const p=v.play();p&&p.catch(()=>{})}else v.pause()});if(on)$$('.dn',s).forEach(count)});$('#dnum').textContent=String(si+1).padStart(2,'0')+' / '+sls.length;$('#dtitle').textContent=sls[si].dataset.t;$('#dprog').style.width=((si+1)/sls.length*100)+'%'};
 const openDeck=(n=0)=>{tm(false);document.body.classList.add('dk');deck.classList.add('on');$$('main video').forEach(v=>v.pause());fit();show(n);if(location.hash!=='#present')history.replaceState(null,'','#present')};
 const closeDeck=()=>{deck.classList.remove('on');document.body.classList.remove('dk');sls.forEach(s=>{s.classList.remove('on');$$('video',s).forEach(v=>v.pause())});if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});history.replaceState(null,'','#start');$('#start').scrollIntoView();$$('main video').forEach(v=>{const r=v.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){const p=v.play();p&&p.catch(()=>{})}})};
-$('#pr').onclick=()=>openDeck(0);$('#dexit').onclick=closeDeck;
+$('#pr').onclick=()=>openDeck(0);
+$$('.lng').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();let hs=location.hash;if(document.body.classList.contains('dk')){hs='#present';try{sessionStorage.setItem('iogSlide',si)}catch(_){}}location.href=a.getAttribute('href')+hs}));$('#dexit').onclick=closeDeck;
 $('#dprev').onclick=()=>show(si-1);$('#dnext').onclick=()=>show(si+1);
 const fsb=$('#dfs');if(!document.fullscreenEnabled)fsb.style.display='none';
 fsb.onclick=()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});else deck.requestFullscreen().catch(()=>{fsb.style.display='none'})};
@@ -1588,10 +1590,10 @@ addEventListener('hashchange',()=>{if(location.hash==='#present'&&!deck.classLis
 
 /* ---------- loader ---------- */
 const ld=$('#ld'),hv=$('#start video');let lp=0;const pi=setInterval(()=>{lp=Math.min(.9,lp+.12);ld.style.setProperty('--p',lp)},120);
-let fin=false;const done=()=>{if(fin)return;fin=true;clearInterval(pi);ld.style.setProperty('--p',1);setTimeout(()=>{ld.classList.add('x');setFly(active||'start');onS()},300)};
+let fin=false,jump=null;const done=()=>{if(fin)return;fin=true;clearInterval(pi);ld.style.setProperty('--p',1);setTimeout(()=>{jump&&jump();ld.classList.add('x');setFly(active||'start');onS()},300)};
 if(hv.readyState>=3)done();else{hv.addEventListener('canplay',done,{once:true});setTimeout(done,2500)}
-if(location.hash==='#present')openDeck(0);
-else if(location.hash){const t=document.getElementById(location.hash.slice(1));t&&setTimeout(()=>t.scrollIntoView(),50)}
+if(location.hash==='#present'){let n=0;try{n=+(sessionStorage.getItem('iogSlide')||0);sessionStorage.removeItem('iogSlide')}catch(_){}openDeck(n||0)}
+else if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t){jump=()=>t.scrollIntoView({behavior:'instant'});jump();setTimeout(jump,60)}}
 window.__deck={openDeck,show,closeDeck};
 }
 
